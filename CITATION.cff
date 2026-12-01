@@ -3,7 +3,7 @@ message: "If you use this dataset, please cite it as below."
 type: dataset
 title: "AI exposure and Minimum Viable Output (MVO) scores for UK occupations (SOC 2020)"
 version: 2.0.0
-date-released: 2026-12-15  # TODO: set to the release date
+date-released: 2026-12-01
 authors:
   - family-names: Ransom
     given-names: James
