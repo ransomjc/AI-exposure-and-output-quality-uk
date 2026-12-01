@@ -22,7 +22,7 @@ dimensions:
     # Not distributed: create it from Appendix A of the working paper (see prompts/eloundou_rubric_README.md)
     prompt: prompts/eloundou_prompt.md
     fields: [Score, Justification]
-    models: [google/gemini-4-carbon]
+    models: *panel
 
 # OpenRouter `reasoning` parameter sent with every request. Gemini and Claude do not accept
 # effort "none"; "low" produced no or almost no reasoning tokens for these short answers.

@@ -22,7 +22,7 @@ abstract: >-
   Minimum Viable Output (whether generative AI can produce an output the recipient would
   accept) for the 2,647 tasks and 412 unit groups of the UK Standard Occupational
   Classification 2020, rated 0-3 by a panel of five large language models, with an
-  Eloundou et al. (2023) benchmark score. Includes every model rating and written
+  Eloundou et al. (2023) benchmark score rated by the same panel. Includes every model rating and written
   justification for two scoring rounds (March 2026 and November 2026), the prompts, code,
   and employment counts by region from the ONS Annual Population Survey.
 keywords:

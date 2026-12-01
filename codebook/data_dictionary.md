@@ -37,10 +37,10 @@ The Eloundou categories are closer to nominal than ordinal: 3 is not "more expos
 
 ## Rounds
 
-| Round | Scored | Exposure and MVO panel | Eloundou model |
+| Round | Scored | Exposure and MVO panel | Eloundou model(s) |
 |---|---|---|---|
 | `v1` | February–March 2026 | Qwen 3.5 Flash, Gemini 3.1 Flash Lite, GPT-5.4, DeepSeek V3.2, Claude Haiku 4.5 | Gemini 3.1 Flash Lite |
-| `v2` | 19–20 November 2026 | Gemini 4 Carbon, DeepSeek V4 Pro, Claude Sonnet 5.5, GPT-6.1 Terra, Mistral Medium 3.5 | Gemini 4 Carbon |
+| `v2` | 19–20 November 2026 (Eloundou: Gemini 20 November, other models 1 December) | Gemini 4 Carbon, DeepSeek V4 Pro, Claude Sonnet 5.5, GPT-6.1 Terra, Mistral Medium 3.5 | The same five models |
 
 The prompts were the same in both rounds. The summary files (`tasks_scores.csv`, `occupations_soc2020.csv`, `employment_regions_jun2026.csv`) are for round v2.
 
@@ -61,10 +61,10 @@ One row per SOC 2020 group at each of the four levels: 9 Major, 26 Sub-Major, 10
 | `exposure_sd` | number | Standard deviation of the values averaged: task medians within a Unit group, or group means within a higher-level group |
 | `exposure_model_sd` | number | Average disagreement between models: the task-level standard deviation across the five models, averaged in the same way as the score |
 | `mvo_mean`, `mvo_sd`, `mvo_model_sd` | number | As above, for MVO |
-| `eloundou_mean`, `eloundou_sd` | number | As above, for the Eloundou benchmark (single model, so there is no model SD) |
-| `eloundou_share_exposed` | number, 0–1 | Share of tasks with any Eloundou exposure (score 1–3). For a Unit group, the share of its tasks; higher levels are unweighted means of the groups below, as for the scores. Because the Eloundou categories are not a ranking, this is the preferred Eloundou summary. |
+| `eloundou_mean`, `eloundou_sd`, `eloundou_model_sd` | number | As above, for the Eloundou benchmark |
+| `eloundou_share_exposed` | number, 0–1 | Share of tasks that a majority of models rate as exposed (Eloundou score 1–3; `eloundou_exposed` in `tasks_scores.csv`). For a Unit group, the share of its tasks; higher levels are unweighted means of the groups below, as for the scores. Because the Eloundou categories are not a ranking, this is the preferred Eloundou summary. |
 
-**Aggregation.** For each task, the exposure and MVO score is the median of the five models' ratings. A Unit group's score is the mean of its tasks' medians. A Minor group's score is the unweighted mean of its Unit groups' scores, and so on up to Major groups. Groups are not weighted by employment or by number of tasks. Means and standard deviations are rounded to 2 decimal places at each level before the next level is calculated. To weight by employment, combine the Unit-group rows with `employment_regions_jun2026.csv`.
+**Aggregation.** For each task, the score on each dimension is the median of the five models' ratings. A Unit group's score is the mean of its tasks' medians. A Minor group's score is the unweighted mean of its Unit groups' scores, and so on up to Major groups. Groups are not weighted by employment or by number of tasks. Means and standard deviations are rounded to 2 decimal places at each level before the next level is calculated. To weight by employment, combine the Unit-group rows with `employment_regions_jun2026.csv`.
 
 ## `data/tasks_scores.csv`
 
@@ -81,11 +81,14 @@ One row per task (2,647 rows). Round v2.
 | `exposure_sd` | number | Standard deviation across models (sample SD, 2 dp) |
 | `exposure_n_models` | integer | Number of models with a valid score (5 for every v2 task) |
 | `mvo_median`, `mvo_mean`, `mvo_sd`, `mvo_n_models` | | As above, for MVO |
-| `eloundou_score` | integer, 0–3 | Eloundou benchmark score (single model) |
+| `eloundou_median`, `eloundou_mean`, `eloundou_sd`, `eloundou_n_models` | | As above, for the Eloundou benchmark |
+| `eloundou_share_models_exposed` | number, 0–1 | Share of models rating the task as exposed (Eloundou score 1–3) |
+| `eloundou_exposed` | 0 or 1 | 1 if a majority of models (at least 3 of 5) rate the task as exposed |
+| `eloundou_mode` | integer, 0–3 | The category most models chose. Empty when two categories tie. |
 
 ## `data/ratings_raw_long.csv`
 
-Every rating from every model in both rounds: one row per task × round × dimension × model (58,234 rows = 2,647 tasks × 11 model–dimension pairs × 2 rounds).
+Every rating from every model in both rounds: one row per task × round × dimension × model (68,822 rows: 2,647 tasks × 11 model–dimension pairs in v1, and × 15 in v2).
 
 | Column | Type | Description |
 |---|---|---|
@@ -113,7 +116,7 @@ Read with, for example, `pandas.read_json("data/justifications.jsonl", lines=Tru
 
 ## `data/models.csv`
 
-One row per round × dimension × model (22 rows).
+One row per round × dimension × model (26 rows).
 
 | Column | Description |
 |---|---|
@@ -154,7 +157,7 @@ Employment by SOC 2020 group and UK region from the ONS Annual Population Survey
 | `employment` | Estimated number of people in employment. Empty where Nomis does not publish an estimate. |
 | `ci95` | 95% confidence interval (±) |
 | `nomis_flag` | Nomis reliability flags: `!` estimate and interval not available (sample size 0–2, or disclosive); `*` estimate and interval unreliable (sample size 3–9); `~` estimate is less than 500. Empty if none apply. |
-| `exposure_mean`, `mvo_mean`, `eloundou_mean` | The group's scores from `occupations_soc2020.csv` (empty for `Total`) |
+| `exposure_mean`, `mvo_mean`, `eloundou_mean`, `eloundou_share_exposed` | The group's scores from `occupations_soc2020.csv` (empty for `Total`) |
 
 Sums of Unit-group employment fall slightly short of the published totals because suppressed cells are empty.
 
@@ -162,21 +165,23 @@ Sums of Unit-group employment fall slightly short of the published totals becaus
 
 Written by `code/03_validation.py` from `ratings_raw_long.csv`.
 
-- **`agreement_summary.csv`:** for each round and panel dimension (exposure and MVO):
-  - Krippendorff's alpha, ordinal (`alpha_ordinal`) and interval (`alpha_interval`).
-  - The mean across model pairs of quadratic-weighted Cohen's kappa (`mean_weighted_kappa`) and of the Spearman correlation (`mean_spearman`).
+- **`agreement_summary.csv`:** for each round and dimension rated by more than one model (v1 Eloundou had one model, so it is not included):
+  - Krippendorff's alpha, nominal (`alpha_nominal`), ordinal (`alpha_ordinal`) and interval (`alpha_interval`). Nominal is the appropriate one for Eloundou.
+  - For Eloundou only, `alpha_exposed`: nominal alpha on whether each model rates the task as exposed (score 1–3) or not.
+  - The mean across model pairs of Cohen's kappa, unweighted (`mean_kappa`) and quadratic-weighted (`mean_weighted_kappa`), and of the Spearman correlation (`mean_spearman`).
   - The share of tasks where all five models give the same score (`all_models_agree`).
   - The mean task-level standard deviation across models (`mean_task_sd`).
 - **`agreement_pairwise.csv`:** for every pair of models in a round:
-  - weighted kappa, Spearman correlation and the share of tasks with the same score (`exact_agreement`).
+  - Cohen's kappa, unweighted (`kappa`) and quadratic-weighted (`weighted_kappa`), the Spearman correlation and the share of tasks with the same score (`exact_agreement`).
   - `n_tasks`: tasks both models scored.
 - **`measure_correlations.csv`:** for each round, Pearson and Spearman correlations between each pair of measures (exposure, MVO, Eloundou):
-  - **At task level:** task medians (the single model's score for Eloundou).
+  - **At task level:** task medians.
   - **At Unit-group level:** the mean of those task scores.
 - **`round_stability.csv`:** v1 against v2 for each dimension:
-  - **At task level:** compares task medians (the single model's score for Eloundou). Adds the share of tasks with the same score (`exact_agreement`) and within one point (`within_one`).
+  - **At task level:** compares task medians. Adds the share of tasks with the same score (`exact_agreement`) and within one point (`within_one`).
   - **At Unit-group level:** compares the mean of task scores.
   - **At both levels:** Pearson and Spearman correlations, the mean in each round, and `mean_difference` (v2 − v1).
+  - **`eloundou_gemini`:** v1 Eloundou was scored by one model (Gemini 3.1 Flash Lite). This row compares it with v2's Gemini model alone, for a like-for-like comparison.
 
 ## `data/v1_march2026/`
 

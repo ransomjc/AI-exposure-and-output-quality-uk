@@ -71,7 +71,8 @@ def main():
 
     emp = parse_nomis(Path(args.source))
     occ = read_csv(DATA / 'occupations_soc2020.csv')[
-        ['soc2020_code', 'title', 'exposure_mean', 'mvo_mean', 'eloundou_mean']]
+        ['soc2020_code', 'title', 'exposure_mean', 'mvo_mean', 'eloundou_mean',
+         'eloundou_share_exposed']]
     df = emp.merge(occ, on='soc2020_code', how='left')
 
     unmatched = df[(df['level'] != 'All') & df['exposure_mean'].isna()]['soc2020_code'].unique()
@@ -79,7 +80,7 @@ def main():
         print(f"Warning: {len(unmatched)} SOC codes have no scores: {list(unmatched)}")
     df['title'] = df['title'].fillna(df['nomis_title'])
     cols = ['soc2020_code', 'level', 'title', 'region', 'employment', 'ci95', 'nomis_flag',
-            'exposure_mean', 'mvo_mean', 'eloundou_mean']
+            'exposure_mean', 'mvo_mean', 'eloundou_mean', 'eloundou_share_exposed']
     df[cols].to_csv(args.out, index=False, encoding='utf-8')
 
     print(f"{args.out}: {len(df)} rows, {df['soc2020_code'].nunique()} SOC groups x "

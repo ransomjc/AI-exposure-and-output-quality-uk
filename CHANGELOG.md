@@ -6,7 +6,7 @@ Second scoring round (v2) and restructured for deposit on Zenodo.
 
 **New scores**
 - All 2,647 tasks rescored for exposure and MVO by a new panel of five models (Gemini 4 Carbon, DeepSeek V4 Pro, Claude Sonnet 5.5, GPT-6.1 Terra, Mistral Medium 3.5), 19 November 2026. Prompts unchanged from v1.
-- Eloundou benchmark rescored with Gemini 4 Carbon (20 November 2026).
+- Eloundou benchmark rescored by the same five-model panel (Gemini 4 Carbon on 20 November 2026, the other four on 1 December 2026). v1 used one model. New task-level columns give the share of models rating each task exposed, a majority flag and the modal category.
 - v2 exposure scores are lower than v1 (mean task median 1.05 against 1.29). MVO is close to v1 (0.96 against 1.00). Rankings are stable: Unit-group correlations with v1 are 0.94 (exposure) and 0.95 (MVO). See `data/validation/round_stability.csv`.
 
 **New files**
@@ -16,7 +16,7 @@ Second scoring round (v2) and restructured for deposit on Zenodo.
 - `data/occupations_soc2020.csv` and `data/tasks_scores.csv`: exposure, MVO and Eloundou in one table at each level, with the spread across models.
 - `data/employment_regions_jun2026.csv`: Nomis APS employment by occupation and UK region (July 2025 to June 2026), with scores attached.
 - `data/validation/`: inter-model agreement, correlations between the three measures, and v1 to v2 stability.
-- `eloundou_share_exposed` in `occupations_soc2020.csv`: the share of tasks with any Eloundou exposure, which is a better summary of a categorical scale than the mean.
+- `eloundou_share_exposed` in `occupations_soc2020.csv`: the share of tasks that a majority of models rate exposed (any Eloundou category), which is a better summary of a categorical scale than the mean.
 - `code/`, `codebook/data_dictionary.md`, `CITATION.cff`, licences.
 
 **Changes**

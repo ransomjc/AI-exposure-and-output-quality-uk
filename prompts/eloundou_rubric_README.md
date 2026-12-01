@@ -23,4 +23,4 @@ The prompt was sent in the same way as the other two: as a single user message w
 
 ## Re-running the benchmark
 
-`code/01_score_tasks.py --dimension eloundou` reads the prompt from `prompts/eloundou_prompt.md`, which is not included in the repository and can be created by copy the wording from Appendix A of the working paper.
+`code/01_score_tasks.py --dimension eloundou` reads the prompt from `prompts/eloundou_prompt.md`, which is not included in the repository and can be created by copying the wording from Appendix A of the working paper.

@@ -9,7 +9,6 @@ DATA = ROOT / 'data'
 PROMPTS = ROOT / 'prompts'
 
 DIMENSIONS = ['exposure', 'mvo', 'eloundou']
-PANEL_DIMENSIONS = ['exposure', 'mvo']  # scored by a panel of models; eloundou by one model
 VALID_SCORES = (0, 1, 2, 3)
 LEVELS = ['Major', 'Sub-Major', 'Minor', 'Unit']
 

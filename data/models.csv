@@ -21,3 +21,7 @@ v2,mvo,anthropic/claude-sonnet-5.5,anthropic,claude-sonnet-5.5,2026-11-19,batch,
 v2,mvo,openai/gpt-6.1-terra,openai,gpt-6.1-terra,2026-11-19,batch,none,,provider default,prompts/mvo_prompt.md,
 v2,mvo,mistralai/mistral-medium-3-5,mistralai,mistral-medium-3-5,2026-11-19,batch,none,,provider default,prompts/mvo_prompt.md,
 v2,eloundou,google/gemini-4-carbon,google,gemini-4-carbon,2026-11-20,batch,low,,provider default,prompts/eloundou_rubric_README.md,requests that failed in the batch were resent in real time (max_tokens 1024)
+v2,eloundou,deepseek/deepseek-v4-pro,deepseek,deepseek-v4-pro,2026-12-01,real-time,none,1024,provider default,prompts/eloundou_rubric_README.md,
+v2,eloundou,anthropic/claude-sonnet-5.5,anthropic,claude-sonnet-5.5,2026-12-01,batch,low,,provider default,prompts/eloundou_rubric_README.md,
+v2,eloundou,openai/gpt-6.1-terra,openai,gpt-6.1-terra,2026-12-01,real-time,none,1024,provider default,prompts/eloundou_rubric_README.md,
+v2,eloundou,mistralai/mistral-medium-3-5,mistralai,mistral-medium-3-5,2026-12-01,batch,none,,provider default,prompts/eloundou_rubric_README.md,

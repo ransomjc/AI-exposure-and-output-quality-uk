@@ -7,7 +7,7 @@ This dataset scores every task in the UK Standard Occupational Classification 20
 - **Exposure:** how much generative AI could reduce the time a worker spends on the task.
 - **Minimum Viable Output (MVO):** whether generative AI can independently produce an output that the task's intended recipient would accept.
 
-Each of the 2,647 tasks in the 412 SOC 2020 unit groups is rated 0–3 by a panel of five large language models (LLMs). The ratings are then aggregated to occupations at every SOC level. A benchmark score using the rubric of Eloundou et al. (2023) is included for comparison.
+Each of the 2,647 tasks in the 412 SOC 2020 unit groups is rated 0–3 by a panel of five large language models (LLMs). The ratings are then aggregated to occupations at every SOC level. The same panel also rates each task on the rubric of Eloundou et al. (2023), as a benchmark for comparison.
 
 The release includes every individual model rating and written justification from two scoring rounds (March 2026 and November 2026). It also includes the prompts, the code, and employment counts by occupation and region from the ONS Annual Population Survey.
 
@@ -37,7 +37,7 @@ LICENSE-CODE                      MIT (code/)
 data/
   occupations_soc2020.csv         551 SOC groups (9 Major, 26 Sub-Major, 104 Minor, 412 Unit), v2 scores
   tasks_scores.csv                2,647 tasks, v2 scores (median, mean, SD across models)
-  ratings_raw_long.csv            58,234 ratings: task x round x dimension x model
+  ratings_raw_long.csv            68,822 ratings: task x round x dimension x model
   justifications.jsonl            the models' written answers, same rows as above
   models.csv                      model IDs, dates and request settings
   tasks_source.csv                SOC 2020 task text and codes (the scoring input)
@@ -63,16 +63,16 @@ code/
 
 1. **Tasks.** The 2,647 task statements listed for the 412 unit groups in ONS SOC 2020 Volume 1 (`data/tasks_source.csv`).
 2. **Prompts.** Each task is sent with its unit group title, using the templates in `prompts/`. The prompts are part of the measurement instrument. They are the exact text sent, so read the raw files: GitHub renders the `~` marks around percentages in `exposure_prompt.md` as strikethrough. Each prompt is sent as a single user message with no system prompt. The model replies in a fixed format (for MVO: output, recipient, score, justification). The Eloundou benchmark prompt is adapted from Eloundou et al. and is not redistributed here. [`prompts/eloundou_rubric_README.md`](prompts/eloundou_rubric_README.md) gives the sources, the changes made, and where to find the wording used (Appendix A of the working paper).
-3. **Models.** Exposure and MVO are each rated by a panel of five models from different developers, accessed through OpenRouter. The Eloundou benchmark is rated by one model. Model IDs, dates and settings are in `data/models.csv`.
+3. **Models.** Each dimension is rated by a panel of five models from different developers, accessed through OpenRouter. In v1 the Eloundou benchmark was rated by one model. Because the Eloundou categories are not a ranking, the share of tasks that a majority of models rate exposed is also reported. Model IDs, dates and settings are in `data/models.csv`.
 4. **Task scores.** The task score is the median of the five models' scores.
 5. **Occupation scores.** A unit group's score is the unweighted mean of its tasks' scores. Higher SOC levels are unweighted means of the groups below. See the data dictionary for details.
 
 ### Scoring rounds
 
-| Round | Date | Exposure and MVO panel |
+| Round | Date | Panel |
 |---|---|---|
 | v1 | February–March 2026 | Qwen 3.5 Flash, Gemini 3.1 Flash Lite, GPT-5.4, DeepSeek V3.2, Claude Haiku 4.5 |
-| v2 | November 2026 | Gemini 4 Carbon, DeepSeek V4 Pro, Claude Sonnet 5.5, GPT-6.1 Terra, Mistral Medium 3.5 |
+| v2 | November–December 2026 | Gemini 4 Carbon, DeepSeek V4 Pro, Claude Sonnet 5.5, GPT-6.1 Terra, Mistral Medium 3.5 |
 
 The prompts were identical in both rounds. The headline files use v2. v1 is kept so that results in the March 2026 working paper can be reproduced, and so that stability across model generations can be measured.
 
@@ -82,10 +82,13 @@ The prompts were identical in both rounds. The headline files use v2. v1 is kept
 |---|---|---|---|---|
 | Exposure | 0.69 | 0.64 | 0.83 | 0.94 |
 | MVO | 0.76 | 0.77 | 0.89 | 0.95 |
+| Eloundou | – | 0.62 | 0.75 | 0.89 |
+
+Eloundou in v1 was rated by one model, so it has no v1 agreement figure, and its v1–v2 correlations compare one model with the v2 panel median. The Eloundou categories are nominal, so ordinal α is only indicative: nominal α is 0.47, and α for the split between exposed and not exposed is 0.67. DeepSeek V4 Pro is the least consistent with the other models on this rubric (it rates many tasks 1, direct LLM exposure, where the others rate 0 or 2). See `agreement_summary.csv` and `agreement_pairwise.csv`.
 
 The two panels rank occupations very similarly. The level of exposure fell between rounds: the mean task median was 1.29 in v1 and 1.05 in v2. MVO barely changed (1.00 and 0.96). Absolute exposure levels therefore depend on the panel, and rankings are more robust than levels.
 
-The three measures agree more closely in v2 than in v1. The Unit-group correlations are 0.93 for exposure with MVO, 0.87 for Eloundou with exposure and 0.89 for Eloundou with MVO (`measure_correlations.csv`).
+The three measures agree more closely in v2 than in v1. The Unit-group correlations are 0.93 for exposure with MVO, 0.86 for Eloundou with exposure and 0.89 for Eloundou with MVO (`measure_correlations.csv`).
 
 ## Reproducing the results
 
