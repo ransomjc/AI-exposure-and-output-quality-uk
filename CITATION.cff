@@ -3,6 +3,7 @@ message: "If you use this dataset, please cite it as below."
 type: dataset
 title: "AI exposure and Minimum Viable Output (MVO) scores for UK occupations (SOC 2020)"
 version: 2.0.0
+doi: 10.5281/zenodo.24726251
 date-released: 2026-12-01
 authors:
   - family-names: Ransom

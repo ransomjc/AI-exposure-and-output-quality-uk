@@ -1,5 +1,7 @@
 # AI exposure and Minimum Viable Output (MVO) scores for UK occupations (SOC 2020)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24726251.svg)](https://doi.org/10.5281/zenodo.24726251)
+
 James Ransom and Richard Whittle, University of Salford
 
 This dataset scores every task in the UK Standard Occupational Classification 2020 (SOC 2020) on two dimensions of generative-AI exposure:
@@ -123,7 +125,11 @@ Models and settings are set in `code/config.yaml`. The output in `output/` has t
 
 ## Citation
 
-Please cite the dataset using the DOI on Zenodo [TODO: DOI badge after the first release]. GitHub's "Cite this repository" button uses `CITATION.cff`.
+Please cite the dataset using its Zenodo DOI:
+
+> Ransom, J. and Whittle, R. (2026). *AI exposure and Minimum Viable Output (MVO) scores for UK occupations (SOC 2020)* (Version 2.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24726251
+
+This DOI always resolves to the latest version. To cite version 2.0.0 specifically, use [10.5281/zenodo.24726252](https://doi.org/10.5281/zenodo.24726252). GitHub's "Cite this repository" button uses `CITATION.cff`.
 
 ## Contact
 
