@@ -1,0 +1,11 @@
+# Local scoring output (code/01_score_tasks.py) and secrets
+output/
+.env
+
+# Python and OS files
+__pycache__/
+.venv/
+.DS_Store
+
+# The Eloundou et al. rubric is not redistributed (see prompts/eloundou_rubric_README.md)
+prompts/eloundou_prompt.md

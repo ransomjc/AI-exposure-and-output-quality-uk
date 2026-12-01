@@ -1,0 +1,36 @@
+# Settings for 01_score_tasks.py, as used for round v2 (November 2026).
+# Model IDs are OpenRouter IDs (https://openrouter.ai/models). Models are retired over time;
+# replace them with current models to run a new round.
+
+round: v2
+
+dimensions:
+  exposure:
+    prompt: prompts/exposure_prompt.md
+    fields: [Score, Justification]
+    models: &panel
+      - google/gemini-4-carbon
+      - deepseek/deepseek-v4-pro
+      - anthropic/claude-sonnet-5.5
+      - openai/gpt-6.1-terra
+      - mistralai/mistral-medium-3-5
+  mvo:
+    prompt: prompts/mvo_prompt.md
+    fields: [Output, Recipient, Score, Justification]
+    models: *panel
+  eloundou:
+    # Not distributed: create it from Appendix A of the working paper (see prompts/eloundou_rubric_README.md)
+    prompt: prompts/eloundou_prompt.md
+    fields: [Score, Justification]
+    models: [google/gemini-4-carbon]
+
+# OpenRouter `reasoning` parameter sent with every request. Gemini and Claude do not accept
+# effort "none"; "low" produced no or almost no reasoning tokens for these short answers.
+reasoning: {effort: none}
+reasoning_overrides:
+  google/gemini-4-carbon: {effort: low}
+  anthropic/claude-sonnet-5.5: {effort: low}
+
+# Temperature is not set, so each provider's default applies.
+max_tokens: 1024            # answers are about 70-130 tokens
+max_concurrent_requests: 20

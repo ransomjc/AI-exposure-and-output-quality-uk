@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "AI exposure and Minimum Viable Output (MVO) scores for UK occupations (SOC 2020)"
+version: 2.0.0
+date-released: 2026-12-15  # TODO: set to the release date
+authors:
+  - family-names: Ransom
+    given-names: James
+    affiliation: University of Salford
+    orcid: "https://orcid.org/0000-0002-3377-5414"
+  - family-names: Whittle
+    given-names: Richard
+    affiliation: University of Salford
+    orcid: "https://orcid.org/0000-0002-1866-0053"
+repository-code: "https://github.com/ransomjc/AI-exposure-and-output-quality-paper"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: >-
+  Task-level and occupation-level scores for generative-AI exposure (time saved) and
+  Minimum Viable Output (whether generative AI can produce an output the recipient would
+  accept) for the 2,647 tasks and 412 unit groups of the UK Standard Occupational
+  Classification 2020, rated 0-3 by a panel of five large language models, with an
+  Eloundou et al. (2023) benchmark score. Includes every model rating and written
+  justification for two scoring rounds (March 2026 and November 2026), the prompts, code,
+  and employment counts by region from the ONS Annual Population Survey.
+keywords:
+  - generative AI
+  - AI exposure
+  - occupations
+  - SOC 2020
+  - labour market
+  - large language models
+  - United Kingdom
+references:
+  - type: article
+    title: "A Framework for Assessing AI Exposure and Output Quality Across UK Occupations and Regions"
+    authors:
+      - family-names: Ransom
+        given-names: James
+      - family-names: Whittle
+        given-names: Richard
+    publisher:
+      name: SSRN
+    doi: 10.2139/ssrn.6460768
+    url: "https://dx.doi.org/10.2139/ssrn.6460768"

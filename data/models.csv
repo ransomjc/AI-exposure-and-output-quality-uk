@@ -1,0 +1,23 @@
+round,dimension,model_id,provider,model_name,scoring_dates,request_mode,reasoning_effort,max_tokens,temperature,prompt_file,notes
+v1,exposure,qwen/qwen3.5-flash-02-23,qwen,qwen3.5-flash-02-23,2026-02/2026-03,real-time,none,,provider default,prompts/exposure_prompt.md,"task 6240-T5 returned an out-of-range score (4), stored as missing"
+v1,exposure,google/gemini-3.1-flash-lite-preview,google,gemini-3.1-flash-lite-preview,2026-02/2026-03,real-time,none,,provider default,prompts/exposure_prompt.md,
+v1,exposure,openai/gpt-5.4,openai,gpt-5.4,2026-02/2026-03,real-time,none,,provider default,prompts/exposure_prompt.md,
+v1,exposure,deepseek/deepseek-v3.2,deepseek,deepseek-v3.2,2026-02/2026-03,real-time,none,,provider default,prompts/exposure_prompt.md,
+v1,exposure,anthropic/claude-haiku-4.5,anthropic,claude-haiku-4.5,2026-02/2026-03,real-time,none,,provider default,prompts/exposure_prompt.md,
+v1,mvo,qwen/qwen3.5-flash-02-23,qwen,qwen3.5-flash-02-23,2026-02/2026-03,real-time,none,,provider default,prompts/mvo_prompt.md,
+v1,mvo,google/gemini-3.1-flash-lite-preview,google,gemini-3.1-flash-lite-preview,2026-02/2026-03,real-time,none,,provider default,prompts/mvo_prompt.md,
+v1,mvo,openai/gpt-5.4,openai,gpt-5.4,2026-02/2026-03,real-time,none,,provider default,prompts/mvo_prompt.md,
+v1,mvo,deepseek/deepseek-v3.2,deepseek,deepseek-v3.2,2026-02/2026-03,real-time,none,,provider default,prompts/mvo_prompt.md,
+v1,mvo,anthropic/claude-haiku-4.5,anthropic,claude-haiku-4.5,2026-02/2026-03,real-time,none,,provider default,prompts/mvo_prompt.md,
+v1,eloundou,google/gemini-3.1-flash-lite-preview,google,gemini-3.1-flash-lite-preview,2026-02/2026-03,real-time,none,,provider default,prompts/eloundou_rubric_README.md,
+v2,exposure,google/gemini-4-carbon,google,gemini-4-carbon,2026-11-19,batch,low,,provider default,prompts/exposure_prompt.md,requests that failed in the batch were resent in real time (max_tokens 1024)
+v2,exposure,deepseek/deepseek-v4-pro,deepseek,deepseek-v4-pro,2026-11-19,real-time,none,1024,provider default,prompts/exposure_prompt.md,
+v2,exposure,anthropic/claude-sonnet-5.5,anthropic,claude-sonnet-5.5,2026-11-19,batch,low,,provider default,prompts/exposure_prompt.md,
+v2,exposure,openai/gpt-6.1-terra,openai,gpt-6.1-terra,2026-11-19,batch,none,,provider default,prompts/exposure_prompt.md,
+v2,exposure,mistralai/mistral-medium-3-5,mistralai,mistral-medium-3-5,2026-11-19,batch,none,,provider default,prompts/exposure_prompt.md,
+v2,mvo,google/gemini-4-carbon,google,gemini-4-carbon,2026-11-19,batch,low,,provider default,prompts/mvo_prompt.md,requests that failed in the batch were resent in real time (max_tokens 1024)
+v2,mvo,deepseek/deepseek-v4-pro,deepseek,deepseek-v4-pro,2026-11-19,real-time,none,1024,provider default,prompts/mvo_prompt.md,
+v2,mvo,anthropic/claude-sonnet-5.5,anthropic,claude-sonnet-5.5,2026-11-19,batch,low,,provider default,prompts/mvo_prompt.md,
+v2,mvo,openai/gpt-6.1-terra,openai,gpt-6.1-terra,2026-11-19,batch,none,,provider default,prompts/mvo_prompt.md,
+v2,mvo,mistralai/mistral-medium-3-5,mistralai,mistral-medium-3-5,2026-11-19,batch,none,,provider default,prompts/mvo_prompt.md,
+v2,eloundou,google/gemini-4-carbon,google,gemini-4-carbon,2026-11-20,batch,low,,provider default,prompts/eloundou_rubric_README.md,requests that failed in the batch were resent in real time (max_tokens 1024)

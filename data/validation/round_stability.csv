@@ -1,0 +1,7 @@
+dimension,level,n,pearson,spearman,mean_v1,mean_v2,mean_difference,exact_agreement,within_one
+exposure,task,2647,0.832,0.836,1.286,1.053,-0.233,0.693,0.993
+exposure,unit,412,0.938,0.935,1.28,1.056,-0.224,,
+mvo,task,2647,0.885,0.893,1.001,0.958,-0.043,0.789,0.986
+mvo,unit,412,0.951,0.958,1.006,0.973,-0.033,,
+eloundou,task,2647,0.653,0.7,0.77,0.805,0.036,0.67,0.927
+eloundou,unit,412,0.845,0.86,0.761,0.805,0.044,,

@@ -1,0 +1,13 @@
+round,level,measure_a,measure_b,n,pearson,spearman
+v1,task,exposure,mvo,2647,0.766,0.78
+v1,task,exposure,eloundou,2647,0.633,0.699
+v1,task,mvo,eloundou,2647,0.664,0.749
+v1,unit,exposure,mvo,412,0.893,0.897
+v1,unit,exposure,eloundou,412,0.791,0.793
+v1,unit,mvo,eloundou,412,0.831,0.837
+v2,task,exposure,mvo,2647,0.826,0.825
+v2,task,exposure,eloundou,2647,0.725,0.746
+v2,task,mvo,eloundou,2647,0.757,0.785
+v2,unit,exposure,mvo,412,0.933,0.941
+v2,unit,exposure,eloundou,412,0.866,0.893
+v2,unit,mvo,eloundou,412,0.895,0.909

@@ -1,0 +1,552 @@
+soc2020_code,level,title,n_subgroups,n_tasks,exposure_mean,exposure_sd,exposure_model_sd,mvo_mean,mvo_sd,mvo_model_sd,eloundou_mean,eloundou_sd,eloundou_share_exposed
+1,Major,"Managers, directors and senior officials",2,285,1.42,0.1,0.5,1.36,0.11,0.5,1.36,0.06,0.68
+11,Sub-Major,Corporate managers and directors,7,136,1.35,0.22,0.48,1.29,0.38,0.5,1.32,0.4,0.67
+111,Minor,Chief executives and senior officials,2,17,1.11,0.16,0.46,1.11,0.16,0.46,1.39,0.55,0.7
+1111,Unit,Chief executives and senior officials,,9,1.22,0.44,0.42,1.22,0.67,0.55,1.78,0.67,0.89
+1112,Unit,Elected officers and representatives,,8,1.0,0.53,0.51,1.0,1.07,0.36,1.0,1.07,0.5
+112,Minor,Production managers and directors,3,14,1.22,0.05,0.54,1.19,0.34,0.52,1.17,0.29,0.58
+1121,Unit,Production managers and directors in manufacturing,,4,1.25,0.5,0.48,1.5,1.29,0.48,1.0,1.15,0.5
+1122,Unit,Production managers and directors in construction,,4,1.25,0.5,0.52,1.25,0.96,0.41,1.5,1.0,0.75
+1123,Unit,Production managers and directors in mining and energy,,6,1.17,0.41,0.62,0.83,0.98,0.68,1.0,1.1,0.5
+113,Minor,Functional managers and directors,8,58,1.54,0.31,0.48,1.63,0.3,0.5,1.61,0.31,0.84
+1131,Unit,Financial managers and directors,,6,1.67,0.52,0.54,1.5,0.84,0.33,2.0,0.0,1.0
+1132,Unit,"Marketing, sales and advertising directors",,8,1.88,0.64,0.59,2.0,0.53,0.5,1.62,0.74,0.88
+1133,Unit,Public relations and communications directors,,6,1.83,0.75,0.42,1.83,0.98,0.52,1.83,0.41,1.0
+1134,Unit,Purchasing managers and directors,,7,1.71,0.49,0.53,1.86,0.69,0.54,1.71,0.76,0.86
+1135,Unit,Charitable organisation managers and directors,,6,1.17,0.41,0.5,1.33,0.82,0.6,1.33,1.03,0.67
+1136,Unit,Human resource managers and directors,,9,1.67,0.5,0.32,1.89,0.78,0.31,1.67,0.71,0.89
+1137,Unit,Information technology directors,,8,1.25,0.46,0.46,1.38,0.52,0.54,1.75,0.71,0.88
+1139,Unit,Functional managers and directors n.e.c.,,8,1.12,0.35,0.45,1.25,0.71,0.7,1.0,1.07,0.5
+114,Minor,"Directors in logistics, warehousing and transport",1,9,1.67,,0.47,1.67,,0.44,1.78,,0.89
+1140,Unit,"Directors in logistics, warehousing and transport",,9,1.67,0.5,0.47,1.67,1.0,0.44,1.78,0.67,0.89
+115,Minor,Managers and directors in retail and wholesale,1,7,1.29,,0.54,1.57,,0.75,1.43,,0.71
+1150,Unit,Managers and directors in retail and wholesale,,7,1.29,0.49,0.54,1.57,0.98,0.75,1.43,0.98,0.71
+116,Minor,Senior officers in protective services,3,16,1.11,0.1,0.45,0.59,0.3,0.49,0.54,0.16,0.29
+1161,Unit,Officers in armed forces,,4,1.0,0.0,0.44,0.25,0.5,0.58,0.5,1.0,0.25
+1162,Unit,Senior police officers,,5,1.2,0.45,0.38,0.8,0.84,0.58,0.4,0.89,0.2
+1163,Unit,"Senior officers in fire, ambulance, prison and related services",,7,1.14,0.69,0.53,0.71,0.95,0.32,0.71,0.95,0.43
+117,Minor,Health and social services managers and directors,2,15,1.5,0.24,0.39,1.27,0.08,0.34,1.33,0.0,0.67
+1171,Unit,Health services and public health managers and directors,,9,1.33,0.5,0.48,1.22,0.97,0.45,1.33,1.0,0.67
+1172,Unit,Social services managers and directors,,6,1.67,0.52,0.3,1.33,1.03,0.24,1.33,1.03,0.67
+12,Sub-Major,Other managers and proprietors,5,149,1.49,0.18,0.51,1.44,0.25,0.51,1.4,0.3,0.7
+121,Minor,Managers and proprietors in agriculture related services,2,17,1.3,0.42,0.6,1.35,1.2,0.38,1.34,0.94,0.66
+1211,Unit,Managers and proprietors in agriculture and horticulture,,5,1.6,0.55,0.55,2.2,0.45,0.27,2.0,0.0,1.0
+1212,Unit,"Managers and proprietors in forestry, fishing and related services",,12,1.0,0.0,0.64,0.5,0.8,0.49,0.67,0.98,0.33
+122,Minor,Managers and proprietors in hospitality and leisure services,5,30,1.42,0.45,0.57,1.36,0.55,0.55,1.27,0.57,0.65
+1221,Unit,Hotel and accommodation managers and proprietors,,5,1.4,0.55,0.59,1.4,0.89,0.25,1.6,0.89,0.8
+1222,Unit,Restaurant and catering establishment managers and proprietors,,8,1.38,0.52,0.52,1.62,0.92,0.65,1.25,1.04,0.62
+1223,Unit,Publicans and managers of licensed premises,,4,0.75,0.96,0.5,0.5,1.0,0.67,0.5,1.0,0.25
+1224,Unit,Leisure and sports managers and proprietors,,7,1.57,0.79,0.57,1.29,1.38,0.58,1.0,1.0,0.57
+1225,Unit,Travel agency managers and proprietors,,6,2.0,0.63,0.65,2.0,0.63,0.58,2.0,0.0,1.0
+123,Minor,Managers and proprietors in health and care services,3,22,1.39,0.15,0.39,1.15,0.57,0.58,1.1,0.59,0.55
+1231,Unit,Health care practice managers,,9,1.56,0.53,0.5,1.78,0.83,0.75,1.78,0.67,0.89
+1232,Unit,"Residential, day and domiciliary care managers and proprietors",,7,1.29,0.76,0.31,1.0,1.0,0.38,0.86,1.07,0.43
+1233,Unit,Early education and childcare services proprietors,,6,1.33,0.52,0.35,0.67,1.03,0.61,0.67,1.03,0.33
+124,Minor,"Managers in logistics, warehousing and transport",3,16,1.77,0.25,0.53,1.8,0.72,0.4,1.89,0.19,0.94
+1241,Unit,Managers in transport and distribution,,6,1.5,0.55,0.55,1.0,1.1,0.41,1.67,0.82,0.83
+1242,Unit,Managers in storage and warehousing,,5,2.0,0.0,0.52,2.4,0.55,0.38,2.0,0.0,1.0
+1243,Unit,Managers in logistics,,5,1.8,0.45,0.51,2.0,0.71,0.42,2.0,0.0,1.0
+125,Minor,Managers and proprietors in other services,9,64,1.57,0.3,0.48,1.56,0.34,0.64,1.41,0.35,0.7
+1251,Unit,"Property, housing and estate managers",,11,1.27,0.47,0.57,1.36,1.12,0.63,1.55,0.82,0.82
+1252,Unit,Garage managers and proprietors,,7,2.14,0.69,0.51,2.14,0.69,0.54,1.71,0.76,0.86
+1253,Unit,Hairdressing and beauty salon managers and proprietors,,8,1.38,0.92,0.36,1.38,1.51,0.58,0.75,1.04,0.38
+1254,Unit,Waste disposal and environmental services managers,,6,1.67,0.82,0.41,1.67,0.82,0.6,1.67,0.82,0.83
+1255,Unit,Managers and directors in the creative industries,,7,1.43,0.79,0.54,1.29,0.76,0.63,1.29,1.25,0.57
+1256,Unit,Betting shop and gambling establishment managers,,6,1.67,0.52,0.56,1.83,0.41,0.7,1.33,1.03,0.67
+1257,Unit,Hire services managers and proprietors,,7,1.86,0.69,0.35,1.71,0.95,0.62,1.71,0.76,0.86
+1258,Unit,Directors in consultancy services,,6,1.5,0.55,0.44,1.67,0.82,0.49,1.67,0.82,0.83
+1259,Unit,Managers and proprietors in other services n.e.c.,,6,1.17,0.41,0.59,1.0,0.89,0.95,1.0,1.1,0.5
+2,Major,Professional occupations,4,649,1.34,0.24,0.48,1.27,0.48,0.46,1.02,0.39,0.54
+21,Sub-Major,"Science, research, engineering and technology professionals",6,176,1.51,0.18,0.51,1.69,0.29,0.5,1.37,0.36,0.74
+211,Minor,Natural and social science professionals,6,37,1.37,0.28,0.52,1.5,0.5,0.58,0.79,0.6,0.48
+2111,Unit,Chemical scientists,,5,1.4,0.55,0.49,1.4,0.89,0.47,0.6,0.89,0.4
+2112,Unit,Biological scientists,,5,1.2,0.45,0.54,1.0,0.71,0.63,0.4,0.89,0.2
+2113,Unit,Biochemists and biomedical scientists,,6,1.0,0.0,0.5,0.83,0.75,1.02,0.0,0.0,0.0
+2114,Unit,Physical scientists,,4,1.25,0.5,0.68,1.75,0.96,0.51,0.75,0.96,0.5
+2115,Unit,Social and humanities scientists,,7,1.57,0.53,0.43,2.0,0.0,0.5,1.57,0.79,0.86
+2119,Unit,Natural and social science professionals n.e.c.,,10,1.8,0.42,0.51,2.0,0.47,0.38,1.4,0.7,0.9
+212,Minor,Engineering professionals,8,49,1.38,0.12,0.5,1.51,0.26,0.52,1.56,0.42,0.77
+2121,Unit,Civil engineers,,6,1.33,0.52,0.48,1.67,0.52,0.5,2.0,0.0,1.0
+2122,Unit,Mechanical engineers,,5,1.4,0.55,0.49,1.4,0.55,0.42,1.6,0.89,0.8
+2123,Unit,Electrical engineers,,5,1.4,0.55,0.51,1.4,0.89,0.67,0.8,1.1,0.4
+2124,Unit,Electronics engineers,,5,1.4,0.55,0.56,1.6,0.89,0.49,1.6,0.89,0.8
+2125,Unit,Production and process engineers,,8,1.38,0.52,0.55,1.25,0.71,0.7,1.5,0.93,0.75
+2126,Unit,Aerospace engineers,,5,1.2,0.45,0.57,1.2,0.84,0.51,1.6,0.89,0.8
+2127,Unit,Engineering project managers and project engineers,,8,1.62,0.74,0.44,2.0,0.76,0.4,1.25,1.04,0.62
+2129,Unit,Engineering professionals n.e.c.,,7,1.29,0.49,0.43,1.57,0.53,0.46,2.14,0.38,1.0
+213,Minor,Information technology professionals,8,49,1.74,0.27,0.49,2.03,0.37,0.52,1.59,0.25,0.92
+2131,Unit,IT project managers,,7,1.43,0.53,0.51,1.57,0.98,0.58,1.86,0.38,1.0
+2132,Unit,IT managers,,6,1.33,0.52,0.47,1.5,1.22,0.87,1.17,0.98,0.67
+2133,Unit,"IT business analysts, architects and systems designers",,7,1.57,0.53,0.63,1.86,0.38,0.41,1.71,0.76,0.86
+2134,Unit,Programmers and software development professionals ,,10,2.0,0.0,0.49,2.4,0.52,0.44,1.3,0.48,1.0
+2135,Unit,Cyber security professionals,,6,2.0,0.0,0.32,2.17,0.41,0.33,1.83,0.41,1.0
+2136,Unit,IT quality and testing professionals,,4,2.0,0.0,0.34,2.5,0.58,0.52,1.5,0.58,1.0
+2137,Unit,IT network professionals,,5,1.8,0.45,0.56,2.0,1.22,0.54,1.6,0.89,0.8
+2139,Unit,Information technology professionals n.e.c.,,4,1.75,0.96,0.6,2.25,0.5,0.44,1.75,0.5,1.0
+214,Minor,Web and multimedia design professionals,2,10,1.71,0.06,0.48,2.08,0.12,0.56,1.66,0.23,0.79
+2141,Unit,Web design professionals,,4,1.75,0.5,0.57,2.0,0.0,0.63,1.5,1.29,0.75
+2142,Unit,Graphic and multimedia designers,,6,1.67,0.52,0.39,2.17,0.75,0.49,1.83,1.17,0.83
+215,Minor,Conservation and environment professionals,2,18,1.33,0.0,0.53,1.44,0.16,0.44,1.06,0.39,0.56
+2151,Unit,Conservation professionals,,9,1.33,0.5,0.54,1.33,0.87,0.62,0.78,0.97,0.44
+2152,Unit,Environment professionals,,9,1.33,0.5,0.52,1.56,0.73,0.27,1.33,1.0,0.67
+216,Minor,Research and development (r&d) and other research professionals,2,13,1.54,0.48,0.52,1.6,0.57,0.39,1.55,0.07,0.9
+2161,Unit,Research and development (r&d) managers ,,5,1.2,0.45,0.51,1.2,0.84,0.42,1.6,0.89,0.8
+2162,Unit,"Other researchers, unspecified discipline",,8,1.88,0.64,0.54,2.0,0.0,0.36,1.5,0.53,1.0
+22,Sub-Major,Health professionals,5,168,0.99,0.16,0.53,0.6,0.12,0.38,0.49,0.12,0.25
+221,Minor,Medical practitioners,2,15,1.14,0.21,0.55,0.46,0.05,0.36,0.53,0.05,0.27
+2211,Unit,Generalist medical practitioners,,7,1.29,0.76,0.54,0.43,0.53,0.33,0.57,0.98,0.29
+2212,Unit,Specialist medical practitioners,,8,1.0,0.53,0.55,0.5,0.76,0.4,0.5,0.93,0.25
+222,Minor,Therapy professionals,7,45,1.15,0.25,0.45,0.76,0.29,0.53,0.64,0.35,0.32
+2221,Unit,Physiotherapists,,7,1.29,0.49,0.48,1.0,0.82,0.49,0.57,0.98,0.29
+2222,Unit,Occupational therapists,,7,1.14,0.38,0.42,0.57,0.53,0.49,0.57,0.98,0.29
+2223,Unit,Speech and language therapists,,6,1.33,0.52,0.41,0.67,0.82,0.34,0.33,0.82,0.17
+2224,Unit,Psychotherapists and cognitive behaviour therapists,,4,0.75,0.5,0.5,0.5,1.0,0.94,0.5,1.0,0.25
+2225,Unit,Clinical psychologists,,6,1.33,0.52,0.44,1.17,0.41,0.61,1.0,1.1,0.5
+2226,Unit,Other psychologists,,8,1.38,0.52,0.42,1.0,0.93,0.54,1.25,1.04,0.62
+2229,Unit,Therapy professionals n.e.c.,,7,0.86,0.69,0.47,0.43,0.79,0.27,0.29,0.76,0.14
+223,Minor,Nursing professionals,7,45,0.89,0.18,0.7,0.52,0.24,0.36,0.31,0.19,0.16
+2231,Unit,Midwifery nurses,,7,0.71,0.49,0.51,0.57,0.98,0.16,0.29,0.76,0.14
+2232,Unit,Registered community nurses,,6,0.83,0.75,0.76,0.33,0.82,0.42,0.33,0.82,0.17
+2233,Unit,Registered specialist nurses,,7,1.0,0.0,0.61,1.0,0.82,0.55,0.29,0.76,0.14
+2234,Unit,Registered nurse practitioners,,6,1.17,0.41,0.7,0.33,0.82,0.39,0.67,1.03,0.33
+2235,Unit,Registered mental health nurses,,6,0.67,0.52,0.82,0.33,0.82,0.08,0.0,0.0,0.0
+2236,Unit,Registered children's nurses,,7,0.86,0.69,0.65,0.57,0.79,0.49,0.29,0.76,0.14
+2237,Unit,Other registered nursing professionals ,,6,1.0,0.63,0.82,0.5,0.84,0.41,0.33,0.82,0.17
+224,Minor,Veterinarians,1,9,0.78,,0.37,0.67,,0.25,0.44,,0.22
+2240,Unit,Veterinarians,,9,0.78,0.83,0.37,0.67,0.87,0.25,0.44,0.88,0.22
+225,Minor,Other health professionals,7,54,0.99,0.45,0.58,0.57,0.37,0.4,0.53,0.35,0.27
+2251,Unit,Pharmacists,,8,1.5,0.53,0.54,0.88,0.83,0.72,1.0,1.07,0.5
+2252,Unit,Optometrists,,5,1.4,0.55,0.61,1.0,1.0,0.68,0.8,1.1,0.4
+2253,Unit,Dental practitioners,,10,0.9,0.74,0.57,0.7,0.82,0.42,0.4,0.84,0.2
+2254,Unit,Medical radiographers,,10,1.3,0.67,0.58,0.8,0.63,0.38,0.8,1.03,0.4
+2255,Unit,Paramedics,,5,0.2,0.45,0.61,0.2,0.45,0.11,0.4,0.89,0.2
+2256,Unit,Podiatrists,,9,0.78,0.67,0.62,0.44,0.73,0.33,0.33,0.71,0.22
+2259,Unit,Other health professionals n.e.c.,,7,0.86,0.38,0.54,0.0,0.0,0.16,0.0,0.0,0.0
+23,Sub-Major,Teaching and other educational professionals,2,89,1.37,0.08,0.45,1.31,0.17,0.47,1.0,0.42,0.52
+231,Minor,Teaching professionals,8,55,1.31,0.36,0.44,1.19,0.63,0.5,0.7,0.43,0.39
+2311,Unit,Higher education teaching professionals,,7,1.14,0.38,0.19,1.14,1.07,0.47,0.57,0.98,0.29
+2312,Unit,Further education teaching professionals,,5,1.8,0.84,0.45,1.8,0.84,0.63,1.6,0.89,0.8
+2313,Unit,Secondary education teaching professionals,,9,1.22,0.67,0.41,0.78,0.97,0.47,0.56,0.88,0.33
+2314,Unit,Primary education teaching professionals,,9,1.22,0.67,0.32,0.78,1.2,0.43,0.56,0.88,0.33
+2315,Unit,Nursery education teaching professionals,,7,0.71,0.76,0.7,0.57,1.13,0.31,0.14,0.38,0.14
+2316,Unit,Special and additional needs education teaching professionals,,10,1.1,0.57,0.44,0.7,0.95,0.37,0.5,0.85,0.3
+2317,Unit,Teachers of english as a foreign language,,5,1.6,0.55,0.57,2.4,0.55,0.71,1.0,1.0,0.6
+2319,Unit,Teaching professionals n.e.c.,,3,1.67,0.58,0.48,1.33,1.15,0.6,0.67,1.15,0.33
+232,Minor,Other educational professionals,5,34,1.43,0.31,0.46,1.43,0.4,0.44,1.3,0.62,0.66
+2321,Unit,Head teachers and principals,,7,1.29,0.49,0.52,1.29,0.95,0.39,1.43,0.98,0.71
+2322,Unit,Education managers ,,9,1.78,0.44,0.45,2.0,0.71,0.37,2.0,0.0,1.0
+2323,Unit,Education advisers and school inspectors,,7,1.43,0.53,0.49,1.0,0.82,0.58,1.0,1.0,0.57
+2324,Unit,Early education and childcare services managers,,5,1.0,0.71,0.38,1.2,1.1,0.49,0.4,0.89,0.2
+2329,Unit,Other educational professionals n.e.c,,6,1.67,0.52,0.45,1.67,0.82,0.35,1.67,0.82,0.83
+24,Sub-Major,"Business, media and public service professionals",9,216,1.5,0.2,0.42,1.5,0.42,0.5,1.23,0.41,0.65
+241,Minor,Legal professionals,3,17,1.57,0.16,0.33,1.21,0.22,0.38,1.17,0.48,0.62
+2411,Unit,Barristers and judges,,5,1.4,0.55,0.2,1.0,1.0,0.43,0.8,1.1,0.4
+2412,Unit,Solicitors and lawyers,,5,1.6,0.55,0.29,1.2,0.84,0.29,1.0,1.0,0.6
+2419,Unit,Legal professionals n.e.c.,,7,1.71,0.49,0.49,1.43,0.79,0.41,1.71,0.76,0.86
+242,Minor,Finance professionals,3,21,1.78,0.16,0.23,1.67,0.58,0.6,1.72,0.24,0.89
+2421,Unit,Chartered and certified accountants,,9,1.89,0.33,0.28,2.0,0.5,0.34,2.0,0.0,1.0
+2422,Unit,Finance and investment analysts and advisers,,7,1.86,0.38,0.21,2.0,0.82,0.76,1.57,0.79,0.86
+2423,Unit,Taxation experts,,5,1.6,0.55,0.2,1.0,1.0,0.71,1.6,0.89,0.8
+243,Minor,"Business, research and administrative professionals",6,46,1.66,0.21,0.46,1.84,0.24,0.42,1.62,0.38,0.87
+2431,Unit,Management consultants and business analysts,,5,1.4,0.55,0.47,1.6,0.89,0.22,1.6,0.89,0.8
+2432,Unit,Marketing and commercial managers,,6,1.5,0.55,0.44,2.0,0.89,0.5,1.17,0.98,0.67
+2433,Unit,"Actuaries, economists and statisticians",,6,1.67,0.52,0.33,2.0,0.0,0.3,1.17,0.75,0.83
+2434,Unit,Business and related research professionals,,12,2.0,0.6,0.62,2.08,0.67,0.38,2.0,0.6,1.0
+2435,Unit,Professional/chartered company secretaries ,,7,1.71,0.49,0.35,1.86,0.38,0.53,2.0,0.0,1.0
+2439,Unit,"Business, research and administrative professionals n.e.c.",,10,1.7,0.48,0.55,1.5,0.97,0.57,1.8,0.63,0.9
+244,Minor,Business and financial project management professionals,1,7,1.43,,0.53,1.71,,0.54,1.57,,0.86
+2440,Unit,Business and financial project management professionals,,7,1.43,0.53,0.53,1.71,1.11,0.54,1.57,0.79,0.86
+245,Minor,"Architects, chartered architectural technologists, planning officers, surveyors and construction professionals",5,37,1.33,0.31,0.49,1.51,0.38,0.51,1.11,0.7,0.53
+2451,Unit,Architects,,5,1.0,0.0,0.58,1.4,0.55,0.65,1.0,1.41,0.4
+2452,Unit,"Chartered architectural technologists, planning officers and consultants",,10,1.5,0.53,0.47,1.4,0.7,0.41,1.9,0.74,0.9
+2453,Unit,Quantity surveyors,,6,1.5,0.55,0.42,2.0,0.0,0.41,1.33,1.03,0.67
+2454,Unit,Chartered surveyors,,4,1.0,0.0,0.48,1.0,0.0,0.77,0.0,0.0,0.0
+2455,Unit,Construction project managers and related professionals,,12,1.67,0.65,0.5,1.75,0.75,0.32,1.33,0.98,0.67
+246,Minor,Welfare professionals,5,33,1.12,0.27,0.46,0.58,0.25,0.44,0.44,0.38,0.24
+2461,Unit,Social workers,,8,1.25,0.71,0.59,0.75,0.71,0.47,1.0,1.07,0.5
+2462,Unit,Probation officers,,5,1.4,0.55,0.45,0.8,0.84,0.46,0.6,0.89,0.4
+2463,Unit,Clergy,,6,0.67,0.52,0.39,0.17,0.41,0.76,0.0,0.0,0.0
+2464,Unit,Youth work professionals,,6,1.17,0.41,0.47,0.67,1.21,0.28,0.33,0.82,0.17
+2469,Unit,Welfare professionals n.e.c.,,8,1.12,0.35,0.42,0.5,1.07,0.22,0.25,0.71,0.12
+247,Minor,Librarians and related professionals,2,18,1.52,0.32,0.58,1.49,0.55,0.53,1.1,0.57,0.57
+2471,Unit,Librarians,,8,1.75,0.71,0.61,1.88,0.99,0.59,1.5,0.93,0.75
+2472,Unit,"Archivists, conservators and curators",,10,1.3,0.48,0.56,1.1,0.88,0.48,0.7,0.95,0.4
+248,Minor,Quality and regulatory professionals,3,18,1.49,0.43,0.34,1.39,0.99,0.59,0.87,0.81,0.49
+2481,Unit,Quality control and planning engineers,,6,1.67,0.52,0.35,1.67,1.03,0.57,1.0,0.89,0.67
+2482,Unit,Quality assurance and regulatory professionals,,5,1.8,0.45,0.2,2.2,0.45,0.47,1.6,0.89,0.8
+2483,Unit,Environmental health professionals,,7,1.0,0.0,0.48,0.29,0.49,0.72,0.0,0.0,0.0
+249,Minor,Media professionals,4,19,1.63,0.11,0.4,2.06,0.12,0.49,1.47,0.84,0.79
+2491,Unit,"Newspaper, periodical and broadcast editors",,4,1.75,0.5,0.36,2.0,0.0,0.25,2.5,0.58,1.0
+2492,Unit,Newspaper and periodical broadcast journalists and reporters,,6,1.67,0.52,0.33,2.0,1.1,0.35,0.83,0.75,0.67
+2493,Unit,Public relations professionals,,4,1.5,0.58,0.36,2.25,0.5,0.86,0.75,0.96,0.5
+2494,Unit,Advertising accounts managers and creative directors,,5,1.6,0.55,0.55,2.0,0.71,0.49,1.8,0.45,1.0
+3,Major,Associate professional occupations,5,476,1.14,0.47,0.5,0.98,0.56,0.41,0.91,0.54,0.46
+31,Sub-Major,"Science, engineering and technology associate professionals",3,83,1.68,0.41,0.52,1.61,0.65,0.57,1.43,0.62,0.72
+311,Minor,"Science, engineering and production technicians",7,53,1.24,0.17,0.61,0.9,0.35,0.55,0.72,0.31,0.37
+3111,Unit,Laboratory technicians,,7,1.0,0.82,0.87,0.43,0.79,0.39,0.57,0.98,0.29
+3112,Unit,Electrical and electronics technicians ,,6,1.33,0.52,0.51,0.67,1.03,0.74,0.5,1.22,0.17
+3113,Unit,Engineering technicians ,,9,1.33,0.5,0.42,0.89,1.17,0.65,0.56,0.88,0.33
+3114,Unit,Building and civil engineering technicians ,,7,1.29,0.95,0.58,1.14,1.07,0.46,1.14,1.07,0.57
+3115,Unit,Quality assurance technicians ,,7,1.29,0.49,0.56,1.14,1.21,0.63,0.71,0.95,0.43
+3116,Unit,"Planning, process and production technicians",,12,1.42,0.51,0.57,1.42,1.0,0.63,1.17,1.03,0.58
+3119,Unit,"Science, engineering and production technicians n.e.c.",,5,1.0,0.71,0.78,0.6,1.34,0.33,0.4,0.89,0.2
+312,Minor,"Cad, drawing and architectural technicians",1,8,1.75,,0.45,1.75,,0.6,1.88,,0.88
+3120,Unit,"CAD, drawing and architectural technicians",,8,1.75,0.71,0.45,1.75,0.89,0.6,1.88,0.83,0.88
+313,Minor,Information technology technicians,3,22,2.04,0.4,0.51,2.17,0.66,0.57,1.68,0.36,0.91
+3131,Unit,IT operations technicians,,7,1.57,0.53,0.53,1.43,0.98,0.66,2.0,0.0,1.0
+3132,Unit,IT user support technicians,,8,2.25,0.71,0.41,2.38,1.06,0.51,1.75,0.71,0.88
+3133,Unit,Database administrators and web content technicians,,7,2.29,0.49,0.58,2.71,0.49,0.53,1.29,0.76,0.86
+32,Sub-Major,Health and social care associate professionals,4,88,0.9,0.35,0.55,0.58,0.32,0.38,0.5,0.35,0.26
+321,Minor,Health associate professionals,5,30,0.94,0.33,0.66,0.65,0.59,0.45,0.47,0.44,0.23
+3211,Unit,Dispensing opticians,,5,1.0,0.71,0.77,1.0,1.41,0.5,1.0,1.41,0.4
+3212,Unit,Pharmaceutical technicians,,7,1.29,0.76,0.75,0.71,1.11,0.51,0.86,1.07,0.43
+3213,Unit,Medical and dental technicians,,6,0.5,0.55,0.88,0.0,0.0,0.22,0.0,0.0,0.0
+3214,Unit,Complementary health associate professionals,,7,0.71,0.76,0.38,0.14,0.38,0.21,0.29,0.76,0.14
+3219,Unit,Health associate professionals n.e.c.,,5,1.2,0.84,0.5,1.4,0.89,0.79,0.2,0.45,0.2
+322,Minor,Welfare and housing associate professionals,5,32,1.34,0.23,0.44,1.0,0.43,0.52,1.01,0.48,0.52
+3221,Unit,Youth and community workers,,5,1.0,0.0,0.09,0.4,0.55,0.4,0.4,0.89,0.2
+3222,Unit,Child and early years officers,,6,1.5,0.55,0.5,1.17,0.98,0.41,0.83,0.98,0.5
+3223,Unit,Housing officers,,8,1.5,0.53,0.51,0.75,0.89,0.41,1.5,0.93,0.75
+3224,Unit,Counsellors,,5,1.2,0.84,0.55,1.2,1.1,0.71,0.8,1.1,0.4
+3229,Unit,Welfare and housing associate professionals n.e.c.,,8,1.5,0.53,0.56,1.5,1.07,0.65,1.5,0.93,0.75
+323,Minor,Teaching and childcare associate professionals,2,18,0.84,0.23,0.42,0.44,0.32,0.37,0.28,0.08,0.16
+3231,Unit,Higher level teaching assistants,,9,1.0,0.71,0.43,0.67,1.12,0.49,0.33,0.71,0.22
+3232,Unit,Early education and childcare practitioners,,9,0.67,0.5,0.41,0.22,0.44,0.25,0.22,0.67,0.11
+324,Minor,Veterinary nurses,1,8,0.5,,0.66,0.25,,0.2,0.25,,0.12
+3240,Unit,Veterinary nurses,,8,0.5,0.76,0.66,0.25,0.71,0.2,0.25,0.71,0.12
+33,Sub-Major,Protective service occupations,1,45,0.54,,0.48,0.26,,0.22,0.21,,0.13
+331,Minor,Protective service occupations,5,45,0.54,0.36,0.48,0.26,0.19,0.22,0.21,0.23,0.13
+3311,Unit,Non-commissioned officers and other ranks,,9,0.11,0.33,0.48,0.0,0.0,0.0,0.0,0.0,0.0
+3312,Unit,Police officers (sergeant and below),,8,0.5,0.76,0.36,0.38,0.74,0.22,0.12,0.35,0.12
+3313,Unit,Fire service officers (watch manager and below),,9,0.56,0.73,0.52,0.22,0.67,0.21,0.22,0.67,0.11
+3314,Unit,Prison service officers (below principal officer),,9,0.44,0.53,0.4,0.22,0.67,0.16,0.11,0.33,0.11
+3319,Unit,Protective service associate professionals n.e.c.,,10,1.1,0.57,0.66,0.5,0.71,0.51,0.6,0.97,0.3
+34,Sub-Major,"Culture, media and sports occupations",3,91,1.03,0.28,0.48,1.03,0.49,0.42,1.07,0.75,0.48
+341,Minor,"Artistic, literary and media occupations",7,51,0.97,0.47,0.48,0.89,0.72,0.53,0.88,0.74,0.42
+3411,Unit,Artists,,9,1.11,0.6,0.55,1.56,1.01,0.73,2.11,1.27,0.78
+3412,Unit,"Authors, writers and translators",,7,1.71,0.49,0.58,2.14,0.69,0.48,1.57,0.53,1.0
+3413,Unit,"Actors, entertainers and presenters",,7,0.71,0.76,0.45,0.43,0.79,0.8,0.29,0.76,0.14
+3414,Unit,Dancers and choreographers,,4,0.25,0.5,0.11,0.0,0.0,0.34,0.0,0.0,0.0
+3415,Unit,Musicians,,5,1.0,1.0,0.45,0.8,1.1,0.38,0.8,1.1,0.4
+3416,Unit,"Arts officers, producers and directors",,7,1.29,0.49,0.48,0.71,0.95,0.51,0.86,1.07,0.43
+3417,Unit,"Photographers, audio-visual and broadcasting equipment operators",,12,0.75,0.62,0.74,0.58,0.9,0.5,0.5,1.17,0.17
+342,Minor,Design occupations ,3,21,1.34,0.08,0.54,1.57,0.14,0.39,1.9,0.33,0.76
+3421,Unit,Interior designers,,7,1.29,0.49,0.44,1.57,0.79,0.52,1.71,1.25,0.71
+3422,Unit,"Clothing, fashion and accessories designers",,7,1.29,0.49,0.56,1.71,0.76,0.33,2.29,1.11,0.86
+3429,Unit,Design occupations n.e.c.,,7,1.43,0.53,0.61,1.43,0.79,0.31,1.71,1.25,0.71
+343,Minor,Sports and fitness occupations,3,19,0.78,0.69,0.42,0.63,0.55,0.34,0.44,0.42,0.25
+3431,Unit,Sports players,,5,0.0,0.0,0.22,0.0,0.0,0.0,0.0,0.0,0.0
+3432,Unit,"Sports coaches, instructors and officials",,8,1.0,0.93,0.49,0.88,0.99,0.57,0.5,0.93,0.25
+3433,Unit,Fitness and wellbeing instructors,,6,1.33,0.52,0.55,1.0,0.89,0.46,0.83,0.98,0.5
+35,Sub-Major,Business and public service associate professionals,8,169,1.54,0.36,0.46,1.42,0.58,0.47,1.36,0.52,0.72
+351,Minor,Transport associate professionals,2,17,0.78,0.11,0.55,0.24,0.06,0.2,0.44,0.22,0.22
+3511,Unit,Aircraft pilots and air traffic controllers,,10,0.7,0.95,0.57,0.2,0.42,0.2,0.6,0.97,0.3
+3512,Unit,Ship and hovercraft officers,,7,0.86,0.69,0.54,0.29,0.76,0.21,0.29,0.76,0.14
+352,Minor,Legal associate professionals,1,6,1.67,,0.39,1.5,,0.32,1.67,,0.83
+3520,Unit,Legal associate professionals,,6,1.67,0.52,0.39,1.5,0.84,0.32,1.67,0.82,0.83
+353,Minor,Finance associate professionals,4,25,1.9,0.22,0.43,1.67,0.66,0.5,1.92,0.17,0.96
+3531,Unit,Brokers,,8,1.88,0.64,0.59,1.25,1.04,0.47,2.0,0.0,1.0
+3532,Unit,Insurance underwriters,,6,1.83,0.41,0.26,1.67,0.52,0.39,2.0,0.0,1.0
+3533,Unit,Financial and accounting technicians,,5,2.2,0.45,0.38,2.6,0.55,0.49,2.0,0.0,1.0
+3534,Unit,Financial accounts managers,,6,1.67,0.52,0.48,1.17,0.75,0.65,1.67,0.82,0.83
+354,Minor,Business associate professionals,5,23,1.87,0.12,0.41,2.07,0.48,0.48,1.81,0.32,1.0
+3541,Unit,"Estimators, valuers and assessors",,5,1.8,0.45,0.11,2.0,0.0,0.32,2.0,0.0,1.0
+3542,Unit,Importers and exporters,,5,1.8,0.45,0.31,1.4,1.14,0.44,2.0,0.0,1.0
+3543,Unit,Project support officers,,5,2.0,0.0,0.51,2.2,0.84,0.64,1.8,0.45,1.0
+3544,Unit,Data analysts,,4,2.0,0.0,0.5,2.75,0.5,0.36,1.25,0.5,1.0
+3549,Unit,Business associate professionals n.e.c.,,4,1.75,0.5,0.6,2.0,0.0,0.62,2.0,0.0,1.0
+355,Minor,"Sales, marketing and related associate professionals",7,45,1.64,0.31,0.49,1.86,0.38,0.52,1.52,0.33,0.78
+3551,Unit,Buyers and procurement officers,,10,1.7,0.67,0.41,1.7,0.95,0.49,1.4,0.97,0.7
+3552,Unit,Business sales executives,,5,1.6,0.55,0.45,2.0,1.22,0.56,1.6,0.89,0.8
+3553,Unit,Merchandisers ,,6,1.67,0.82,0.56,2.17,0.75,0.5,1.83,0.41,1.0
+3554,Unit,Advertising and marketing associate professionals,,5,2.0,0.71,0.51,2.2,0.45,0.62,1.6,0.89,0.8
+3555,Unit,Estate agents and auctioneers,,6,1.17,0.41,0.48,1.17,1.17,0.35,0.83,0.98,0.5
+3556,Unit,Sales accounts and business development managers,,7,2.0,0.82,0.52,2.14,1.07,0.57,1.71,0.76,0.86
+3557,Unit,Events managers and organisers,,6,1.33,0.52,0.52,1.67,0.82,0.56,1.67,0.82,0.83
+356,Minor,Public services associate professionals,1,9,1.44,,0.41,1.44,,0.49,1.56,,0.78
+3560,Unit,Public services associate professionals,,9,1.44,0.53,0.41,1.44,0.88,0.49,1.56,0.88,0.78
+357,Minor,"HR, training and other vocational associate guidance professionals",4,24,1.67,0.24,0.47,1.66,0.41,0.62,1.21,0.29,0.75
+3571,Unit,Human resources and industrial relations officers,,6,1.5,0.55,0.44,1.33,1.21,0.5,1.5,0.84,0.83
+3572,Unit,Careers advisers and vocational guidance specialists,,6,1.5,0.55,0.59,1.33,1.21,0.67,1.33,1.03,0.67
+3573,Unit,Information technology trainers,,6,2.0,0.0,0.49,2.17,0.75,0.66,1.17,0.75,0.83
+3574,Unit,Other vocational and industrial trainers,,6,1.67,0.52,0.36,1.83,0.75,0.66,0.83,0.75,0.67
+358,Minor,Regulatory associate professionals,2,20,1.36,0.3,0.52,0.96,0.47,0.66,0.76,0.54,0.4
+3581,Unit,Inspectors of standards and regulations,,13,1.15,0.55,0.64,0.62,0.87,0.53,0.38,0.77,0.23
+3582,Unit,Health and safety managers and officers,,7,1.57,0.53,0.41,1.29,1.11,0.78,1.14,1.07,0.57
+4,Major,Administrative and secretarial occupations,2,150,2.28,0.13,0.5,2.25,0.1,0.42,1.68,0.06,0.88
+41,Sub-Major,Administrative occupations,5,106,2.19,0.53,0.46,2.32,0.39,0.41,1.72,0.15,0.89
+411,Minor,Administrative occupations: government and related organisations,3,18,2.17,0.34,0.49,2.39,0.1,0.42,1.72,0.19,0.94
+4111,Unit,National government administrative occupations,,6,2.5,0.55,0.44,2.5,0.55,0.46,1.83,0.41,1.0
+4112,Unit,Local government administrative occupations,,6,1.83,0.41,0.63,2.33,1.21,0.22,1.5,0.84,0.83
+4113,Unit,Officers of non-governmental organisations,,6,2.17,0.75,0.41,2.33,1.21,0.59,1.83,0.41,1.0
+412,Minor,Administrative occupations: finance,5,27,1.86,0.3,0.55,2.05,0.7,0.41,1.56,0.61,0.78
+4121,Unit,Credit controllers,,5,2.2,0.45,0.36,2.6,0.55,0.43,2.0,0.0,1.0
+4122,Unit,"Book-keepers, payroll managers and wages clerks",,7,2.0,0.58,0.52,2.57,0.79,0.31,2.0,0.0,1.0
+4123,Unit,Bank and post office clerks,,6,1.5,1.05,0.61,1.17,1.33,0.26,1.0,1.1,0.5
+4124,Unit,Finance officers,,4,2.0,0.82,0.52,2.5,1.0,0.55,2.0,0.0,1.0
+4129,Unit,Financial administrative occupations n.e.c.,,5,1.6,1.14,0.72,1.4,1.34,0.5,0.8,1.1,0.4
+413,Minor,Administrative occupations: records,6,32,2.56,0.31,0.48,2.46,0.36,0.44,1.7,0.31,0.86
+4131,Unit,Records clerks and assistants,,4,2.75,0.5,0.47,2.5,0.58,0.69,1.5,1.0,0.75
+4132,Unit,Pensions and insurance clerks and assistants,,7,2.71,0.49,0.27,2.71,0.49,0.24,2.0,0.0,1.0
+4133,Unit,Stock control clerks and assistants,,6,2.67,0.82,0.46,2.33,1.21,0.32,1.67,0.82,0.83
+4134,Unit,Transport and distribution clerks and assistants,,5,2.8,0.45,0.18,2.6,0.89,0.29,2.0,0.0,1.0
+4135,Unit,Library clerks and assistants,,5,2.0,1.41,0.93,1.8,1.64,0.72,1.2,1.1,0.6
+4136,Unit,Human resources administrative occupations,,5,2.4,0.55,0.57,2.8,0.45,0.38,1.8,0.45,1.0
+414,Minor,Administrative occupations: office managers and supervisors,3,13,1.52,0.45,0.51,1.85,0.38,0.51,1.67,0.58,0.87
+4141,Unit,Office managers,,4,1.75,0.5,0.48,2.25,0.5,0.64,2.0,0.0,1.0
+4142,Unit,Office supervisors,,5,1.8,0.84,0.4,1.8,1.64,0.27,1.0,1.0,0.6
+4143,Unit,Customer service managers,,4,1.0,0.0,0.64,1.5,0.58,0.63,2.0,0.0,1.0
+415,Minor,Other administrative occupations,3,16,2.86,0.13,0.28,2.86,0.13,0.26,1.97,0.21,1.0
+4151,Unit,Sales administrators,,6,2.83,0.41,0.24,2.83,0.41,0.24,2.0,0.0,1.0
+4152,Unit,Data entry administrators,,6,3.0,0.0,0.15,3.0,0.0,0.17,2.17,0.41,1.0
+4159,Unit,Other administrative occupations n.e.c.,,4,2.75,0.5,0.46,2.75,0.5,0.38,1.75,0.5,1.0
+42,Sub-Major,Secretarial and related occupations,1,44,2.37,,0.55,2.18,,0.44,1.64,,0.86
+421,Minor,Secretarial and related occupations,7,44,2.37,0.21,0.55,2.18,0.25,0.44,1.64,0.36,0.86
+4211,Unit,Medical secretaries,,6,2.5,0.55,0.49,2.5,0.55,0.44,2.0,0.0,1.0
+4212,Unit,Legal secretaries,,6,2.17,0.75,0.66,2.17,1.17,0.52,1.5,0.84,0.83
+4213,Unit,School secretaries,,7,2.14,0.9,0.51,1.86,1.35,0.29,1.86,0.9,0.86
+4214,Unit,Company secretaries and administrators,,9,2.44,0.88,0.6,2.0,1.22,0.58,1.44,0.88,0.78
+4215,Unit,Personal assistants and other secretaries,,6,2.67,0.52,0.55,2.5,0.55,0.52,2.0,0.63,1.0
+4216,Unit,Receptionists,,6,2.17,1.17,0.57,2.0,1.1,0.7,1.67,0.82,0.83
+4217,Unit,Typists and related keyboard occupations,,4,2.5,1.0,0.44,2.25,1.5,0.0,1.0,0.82,0.75
+5,Major,Skilled trades occupations,4,355,0.48,0.14,0.34,0.4,0.19,0.15,0.3,0.1,0.16
+51,Sub-Major,Skilled agricultural and related trades,1,31,0.3,,0.39,0.17,,0.13,0.2,,0.09
+511,Minor,Agricultural and related trades,5,31,0.3,0.27,0.39,0.17,0.26,0.13,0.2,0.28,0.09
+5111,Unit,Farmers,,7,0.71,0.95,0.5,0.57,1.13,0.21,0.57,0.98,0.29
+5112,Unit,Horticultural trades,,6,0.0,0.0,0.26,0.0,0.0,0.0,0.0,0.0,0.0
+5113,Unit,Gardeners and landscape gardeners,,7,0.43,0.79,0.35,0.29,0.76,0.06,0.43,1.13,0.14
+5114,Unit,Groundsmen and greenkeepers,,5,0.2,0.45,0.37,0.0,0.0,0.18,0.0,0.0,0.0
+5119,Unit,Agricultural and fishing trades n.e.c.,,6,0.17,0.41,0.47,0.0,0.0,0.22,0.0,0.0,0.0
+52,Sub-Major,"Skilled metal, electrical and electronic trades",5,147,0.64,0.44,0.41,0.56,0.47,0.18,0.33,0.39,0.18
+521,Minor,"Metal forming, welding and related trades",4,30,0.28,0.12,0.26,0.28,0.14,0.19,0.0,0.0,0.0
+5211,Unit,Sheet metal workers,,7,0.43,0.79,0.32,0.29,0.76,0.16,0.0,0.0,0.0
+5212,Unit,"Metal plate workers, smiths, moulders and related occupations",,12,0.17,0.58,0.0,0.08,0.29,0.05,0.0,0.0,0.0
+5213,Unit,Welding trades,,6,0.33,0.52,0.44,0.33,0.82,0.44,0.0,0.0,0.0
+5214,Unit,Pipe fitters,,5,0.2,0.45,0.27,0.4,0.89,0.11,0.0,0.0,0.0
+522,Minor,"Metal machining, fitting and instrument making trades",5,30,0.48,0.26,0.47,0.41,0.1,0.18,0.3,0.21,0.13
+5221,Unit,Metal machining setters and setter-operators,,6,0.5,0.84,0.46,0.5,0.84,0.23,0.33,0.82,0.17
+5222,Unit,"Tool makers, tool fitters and markers-out",,5,0.2,0.45,0.31,0.4,0.89,0.18,0.6,1.34,0.2
+5223,Unit,Metal working production and maintenance fitters,,5,0.6,0.89,0.29,0.4,0.89,0.09,0.0,0.0,0.0
+5224,Unit,Precision instrument makers and repairers,,8,0.25,0.71,0.66,0.25,0.71,0.17,0.25,0.71,0.12
+5225,Unit,Air-conditioning and refrigeration installers and repairers,,6,0.83,0.75,0.64,0.5,0.84,0.24,0.33,0.82,0.17
+523,Minor,Vehicle trades,6,39,0.47,0.36,0.39,0.35,0.34,0.15,0.17,0.28,0.08
+5231,Unit,"Vehicle technicians, mechanics and electricians",,8,0.38,0.52,0.55,0.0,0.0,0.06,0.0,0.0,0.0
+5232,Unit,Vehicle body builders and repairers ,,6,0.17,0.41,0.15,0.33,0.82,0.09,0.0,0.0,0.0
+5233,Unit,Vehicle paint technicians,,6,0.17,0.41,0.15,0.0,0.0,0.15,0.0,0.0,0.0
+5234,Unit,Aircraft maintenance and related trades,,6,0.83,0.98,0.61,0.67,1.03,0.23,0.67,1.03,0.33
+5235,Unit,Boat and ship builders and repairers,,7,0.29,0.76,0.21,0.29,0.76,0.06,0.0,0.0,0.0
+5236,Unit,Rail and rolling stock builders and repairers,,6,1.0,0.89,0.66,0.83,1.33,0.3,0.33,0.82,0.17
+524,Minor,Electrical and electronic trades,7,43,0.58,0.33,0.55,0.34,0.34,0.2,0.17,0.31,0.09
+5241,Unit,Electricians and electrical fitters,,6,0.33,0.52,0.24,0.33,0.82,0.09,0.0,0.0,0.0
+5242,Unit,Telecoms and related network installers and repairers,,9,0.33,0.5,0.69,0.0,0.0,0.0,0.0,0.0,0.0
+5243,Unit,"Tv, video and audio servicers and repairers",,6,0.33,0.52,0.68,0.17,0.41,0.22,0.0,0.0,0.0
+5244,Unit,Computer system and equipment installers and servicers,,5,1.0,0.71,0.53,0.8,1.3,0.27,0.8,1.1,0.4
+5245,Unit,Security system installers and repairers,,5,0.8,0.45,0.71,0.0,0.0,0.45,0.0,0.0,0.0
+5246,Unit,Electrical service and maintenance mechanics and repairers,,5,1.0,1.0,0.59,0.8,1.1,0.34,0.4,0.89,0.2
+5249,Unit,Electrical and electronic trades n.e.c.,,7,0.29,0.49,0.44,0.29,0.76,0.06,0.0,0.0,0.0
+525,Minor,"Skilled metal, electrical and electronic trades supervisors",1,5,1.4,,0.36,1.4,,0.18,1.0,,0.6
+5250,Unit,"Skilled metal, electrical and electronic trades supervisors",,5,1.4,0.55,0.36,1.4,1.34,0.18,1.0,1.0,0.6
+53,Sub-Major,Skilled construction and building trades,3,65,0.52,0.59,0.18,0.54,0.58,0.1,0.43,0.49,0.24
+531,Minor,Construction and building trades,8,43,0.22,0.12,0.18,0.29,0.14,0.15,0.16,0.3,0.05
+5311,Unit,Steel erectors,,5,0.4,0.89,0.11,0.4,0.89,0.14,0.0,0.0,0.0
+5312,Unit,Stonemasons and related trades,,4,0.25,0.5,0.14,0.25,0.5,0.28,0.75,1.5,0.25
+5313,Unit,Bricklayers ,,5,0.2,0.45,0.27,0.4,0.89,0.09,0.0,0.0,0.0
+5314,Unit,"Roofers, roof tilers and slaters",,5,0.2,0.45,0.11,0.2,0.45,0.22,0.0,0.0,0.0
+5315,Unit,Plumbers and heating and ventilating installers and repairers,,6,0.17,0.41,0.22,0.33,0.82,0.09,0.0,0.0,0.0
+5316,Unit,Carpenters and joiners,,5,0.2,0.45,0.29,0.4,0.89,0.17,0.0,0.0,0.0
+5317,Unit,"Glaziers, window fabricators and fitters",,6,0.33,0.82,0.15,0.33,0.82,0.19,0.5,1.22,0.17
+5319,Unit,Construction and building trades n.e.c.,,7,0.0,0.0,0.13,0.0,0.0,0.0,0.0,0.0,0.0
+532,Minor,Building finishing trades,3,17,0.13,0.23,0.06,0.13,0.23,0.06,0.13,0.23,0.07
+5321,Unit,Plasterers,,7,0.0,0.0,0.06,0.0,0.0,0.0,0.0,0.0,0.0
+5322,Unit,Floorers and wall tilers,,5,0.4,0.89,0.11,0.4,0.89,0.17,0.4,0.89,0.2
+5323,Unit,Painters and decorators,,5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+533,Minor,Construction and building trades supervisors,1,5,1.2,,0.29,1.2,,0.09,1.0,,0.6
+5330,Unit,Construction and building trades supervisors,,5,1.2,0.45,0.29,1.2,1.1,0.09,1.0,1.0,0.6
+54,Sub-Major,"Textiles, printing and other skilled trades",4,112,0.46,0.32,0.4,0.32,0.28,0.17,0.26,0.32,0.11
+541,Minor,Textiles and garments trades,4,29,0.18,0.13,0.22,0.1,0.12,0.09,0.0,0.0,0.0
+5411,Unit,Upholsterers,,8,0.0,0.0,0.11,0.0,0.0,0.0,0.0,0.0,0.0
+5412,Unit,Footwear and leather working trades,,6,0.17,0.41,0.3,0.0,0.0,0.15,0.0,0.0,0.0
+5413,Unit,Tailors and dressmakers,,8,0.25,0.46,0.28,0.25,0.71,0.22,0.0,0.0,0.0
+5419,Unit,"Textiles, garments and related trades n.e.c.",,7,0.29,0.76,0.21,0.14,0.38,0.0,0.0,0.0,0.0
+542,Minor,Printing trades,3,23,0.91,1.25,0.58,0.72,0.86,0.31,0.72,0.86,0.29
+5421,Unit,Pre-press technicians,,6,2.33,0.82,0.77,1.67,1.37,0.52,1.67,1.51,0.67
+5422,Unit,Printers,,10,0.4,0.97,0.62,0.5,1.08,0.15,0.5,1.08,0.2
+5423,Unit,Print finishing and binding workers,,7,0.0,0.0,0.36,0.0,0.0,0.26,0.0,0.0,0.0
+543,Minor,Food preparation and hospitality trades,6,32,0.45,0.48,0.48,0.2,0.49,0.16,0.13,0.33,0.07
+5431,Unit,Butchers,,5,0.0,0.0,0.45,0.0,0.0,0.0,0.0,0.0,0.0
+5432,Unit,Bakers and flour confectioners,,6,0.0,0.0,0.53,0.0,0.0,0.0,0.0,0.0,0.0
+5433,Unit,Fishmongers and poultry dressers,,7,0.14,0.38,0.32,0.0,0.0,0.06,0.0,0.0,0.0
+5434,Unit,Chefs,,5,0.6,0.55,0.53,0.0,0.0,0.09,0.0,0.0,0.0
+5435,Unit,Cooks,,4,0.75,0.5,0.48,0.0,0.0,0.22,0.0,0.0,0.0
+5436,Unit,Catering and bar managers,,5,1.2,0.45,0.57,1.2,1.1,0.62,0.8,1.1,0.4
+544,Minor,Other skilled trades,4,28,0.29,0.39,0.3,0.25,0.32,0.12,0.17,0.34,0.08
+5441,Unit,"Glass and ceramics makers, decorators and finishers",,6,0.0,0.0,0.08,0.0,0.0,0.0,0.0,0.0,0.0
+5442,Unit,Furniture makers and other craft woodworkers,,6,0.33,0.82,0.17,0.33,0.82,0.12,0.0,0.0,0.0
+5443,Unit,Florists,,6,0.83,0.98,0.54,0.67,1.03,0.35,0.67,1.03,0.33
+5449,Unit,Other skilled trades n.e.c.,,10,0.0,0.0,0.42,0.0,0.0,0.0,0.0,0.0,0.0
+6,Major,"Caring, leisure and other service occupations",3,201,0.63,0.29,0.53,0.4,0.45,0.37,0.29,0.36,0.15
+61,Sub-Major,Caring personal service occupations,3,111,0.4,0.09,0.4,0.22,0.19,0.23,0.18,0.09,0.1
+611,Minor,Teaching and childcare support occupations,6,40,0.32,0.22,0.31,0.18,0.11,0.3,0.12,0.14,0.07
+6111,Unit,Early education and childcare assistants,,6,0.17,0.41,0.41,0.17,0.41,0.44,0.0,0.0,0.0
+6112,Unit,Teaching assistants,,6,0.33,0.52,0.41,0.17,0.41,0.48,0.0,0.0,0.0
+6113,Unit,Educational support assistants,,7,0.71,0.76,0.57,0.29,0.76,0.44,0.29,0.76,0.14
+6114,Unit,Childminders,,7,0.43,0.79,0.21,0.29,0.76,0.21,0.14,0.38,0.14
+6116,Unit,Nannies and au pairs,,7,0.14,0.38,0.06,0.0,0.0,0.13,0.29,0.76,0.14
+6117,Unit,Playworkers,,7,0.14,0.38,0.21,0.14,0.38,0.12,0.0,0.0,0.0
+612,Minor,Animal care and control services,2,14,0.5,0.3,0.42,0.42,0.4,0.2,0.28,0.4,0.14
+6121,Unit,Pest control officers,,7,0.71,1.11,0.6,0.71,1.25,0.29,0.57,0.98,0.29
+6129,Unit,Animal care services occupations n.e.c,,7,0.29,0.49,0.25,0.14,0.38,0.12,0.0,0.0,0.0
+613,Minor,Caring personal services,8,57,0.37,0.31,0.48,0.05,0.09,0.18,0.14,0.24,0.08
+6131,Unit,Nursing auxiliaries and assistants,,5,0.0,0.0,0.27,0.0,0.0,0.0,0.0,0.0,0.0
+6132,Unit,Ambulance staff (excluding paramedics),,6,0.0,0.0,0.69,0.0,0.0,0.0,0.0,0.0,0.0
+6133,Unit,Dental nurses,,6,0.17,0.41,0.47,0.0,0.0,0.0,0.0,0.0,0.0
+6134,Unit,Houseparents and residential wardens,,9,0.89,0.6,0.61,0.22,0.67,0.11,0.11,0.33,0.11
+6135,Unit,Care workers and home carers,,8,0.5,0.53,0.43,0.0,0.0,0.35,0.0,0.0,0.0
+6136,Unit,Senior care workers,,11,0.55,0.52,0.6,0.0,0.0,0.21,0.0,0.0,0.0
+6137,Unit,Care escorts,,6,0.33,0.52,0.32,0.17,0.41,0.26,0.67,1.03,0.33
+6138,Unit,"Undertakers, mortuary and crematorium assistants",,6,0.5,0.55,0.48,0.0,0.0,0.48,0.33,0.82,0.17
+62,Sub-Major,"Leisure, travel and related personal service occupations",5,77,0.95,0.53,0.55,0.92,0.59,0.41,0.7,0.47,0.36
+621,Minor,Leisure and travel services,5,38,0.82,0.89,0.51,0.67,0.87,0.32,0.54,0.59,0.28
+6211,Unit,Sports and leisure assistants,,9,0.33,0.71,0.52,0.22,0.67,0.32,0.22,0.67,0.11
+6212,Unit,Travel agents,,6,2.33,0.82,0.56,2.17,1.17,0.74,1.5,0.84,0.83
+6213,Unit,Air travel assistants,,7,0.14,0.38,0.27,0.0,0.0,0.13,0.0,0.0,0.0
+6214,Unit,Rail travel assistants,,7,0.43,0.79,0.53,0.29,0.76,0.12,0.29,0.76,0.14
+6219,Unit,Leisure and travel service occupations n.e.c.,,9,0.89,0.93,0.68,0.67,1.0,0.28,0.67,1.0,0.33
+622,Minor,Hairdressers and related services,2,18,0.5,0.08,0.36,0.56,0.32,0.42,0.16,0.08,0.11
+6221,Unit,Hairdressers and barbers,,9,0.56,0.73,0.39,0.78,1.2,0.5,0.22,0.67,0.11
+6222,Unit,Beauticians and related occupations,,9,0.44,0.73,0.32,0.33,0.71,0.33,0.11,0.33,0.11
+623,Minor,Housekeeping and related services,2,9,0.6,0.57,0.67,0.38,0.53,0.4,0.45,0.07,0.22
+6231,Unit,Housekeepers and related occupations,,4,1.0,1.41,0.39,0.75,1.5,0.34,0.5,1.0,0.25
+6232,Unit,Caretakers,,5,0.2,0.45,0.95,0.0,0.0,0.45,0.4,0.89,0.2
+624,Minor,Cleaning and housekeeping managers and supervisors,1,6,1.83,,0.69,1.83,,0.64,1.33,,0.67
+6240,Unit,Cleaning and housekeeping managers and supervisors,,6,1.83,0.75,0.69,1.83,1.17,0.64,1.33,1.03,0.67
+625,Minor,Bed and breakfast and guest house owners and proprietors ,1,6,1.0,,0.54,1.17,,0.26,1.0,,0.5
+6250,Unit,Bed and breakfast and guest house owners and proprietors ,,6,1.0,1.1,0.54,1.17,1.33,0.26,1.0,1.1,0.5
+63,Sub-Major,Community and civil enforcement occupations,1,13,0.53,,0.64,0.07,,0.48,0.0,,0.0
+631,Minor,Community and civil enforcement occupations,2,13,0.53,0.05,0.64,0.07,0.1,0.48,0.0,0.0,0.0
+6311,Unit,Police community support officers,,6,0.5,0.55,0.4,0.0,0.0,0.3,0.0,0.0,0.0
+6312,Unit,Parking and civil enforcement occupations,,7,0.57,0.53,0.89,0.14,0.38,0.67,0.0,0.0,0.0
+7,Major,Sales and customer service occupations,2,110,1.65,0.54,0.57,1.71,0.48,0.57,1.36,0.37,0.7
+71,Sub-Major,Sales occupations,3,77,1.27,0.5,0.62,1.37,0.6,0.5,1.1,0.24,0.55
+711,Minor,Sales assistants and retail cashiers,5,31,1.47,0.7,0.65,1.57,0.58,0.6,1.23,0.64,0.62
+7111,Unit,Sales and retail assistants,,6,1.0,0.89,0.7,1.67,1.37,0.51,1.0,1.1,0.5
+7112,Unit,Retail cashiers and check-out operators,,5,1.0,1.22,0.86,1.2,1.64,0.69,0.4,0.89,0.2
+7113,Unit,Telephone salespersons,,6,2.67,0.52,0.41,2.5,0.84,0.52,2.0,0.0,1.0
+7114,Unit,Pharmacy and optical dispensing assistants,,6,1.17,0.98,0.58,1.0,1.26,0.52,1.0,1.1,0.5
+7115,Unit,Vehicle and parts salespersons and advisers,,8,1.5,0.76,0.71,1.5,1.07,0.74,1.75,0.71,0.88
+712,Minor,Sales related occupations,6,33,0.7,0.48,0.77,0.7,0.63,0.36,0.82,0.89,0.36
+7121,Unit,Collector salespersons and credit agents,,5,1.2,0.84,0.82,1.2,1.1,0.58,1.2,1.1,0.6
+7122,Unit,"Debt, rent and other cash collectors",,7,0.43,0.79,1.09,0.43,1.13,0.32,0.29,0.76,0.14
+7123,Unit,Roundspersons and van salespersons,,6,0.17,0.41,0.88,0.0,0.0,0.15,0.0,0.0,0.0
+7124,Unit,Market and street traders and assistants,,5,0.2,0.45,0.66,0.0,0.0,0.18,0.0,0.0,0.0
+7125,Unit,Visual merchandisers and related occupations,,4,1.0,0.82,0.65,1.25,0.96,0.5,2.25,1.5,0.75
+7129,Unit,Sales related occupations n.e.c.,,6,1.17,0.75,0.54,1.33,1.21,0.43,1.17,0.98,0.67
+713,Minor,Shopkeepers and sales supervisors,2,13,1.65,0.21,0.45,1.84,0.06,0.55,1.25,0.35,0.68
+7131,Unit,Shopkeepers and owners - retail and wholesale,,8,1.5,0.53,0.5,1.88,0.64,0.72,1.5,0.93,0.75
+7132,Unit,Sales supervisors - retail and wholesale ,,5,1.8,0.84,0.4,1.8,1.64,0.38,1.0,1.0,0.6
+72,Sub-Major,Customer service occupations,2,33,2.03,0.6,0.52,2.05,0.08,0.65,1.62,0.3,0.86
+721,Minor,Customer service occupations,5,28,2.45,0.35,0.42,2.11,0.6,0.61,1.83,0.24,0.92
+7211,Unit,Call and contact centre occupations,,6,2.83,0.41,0.43,2.33,0.52,0.61,2.0,0.0,1.0
+7212,Unit,Telephonists,,6,2.83,0.41,0.14,2.83,0.41,0.68,2.0,0.0,1.0
+7213,Unit,Communication operators,,6,2.17,0.98,0.62,1.83,1.17,0.81,1.67,0.82,0.83
+7214,Unit,Market research interviewers,,4,2.25,0.96,0.47,1.25,1.5,0.47,1.5,1.0,0.75
+7219,Unit,Customer service occupations n.e.c.,,6,2.17,0.41,0.42,2.33,0.52,0.49,2.0,0.0,1.0
+722,Minor,Customer service supervisors,1,5,1.6,,0.63,2.0,,0.69,1.4,,0.8
+7220,Unit,Customer service supervisors,,5,1.6,0.55,0.63,2.0,1.22,0.69,1.4,0.89,0.8
+8,Major,"Process, plant and machine operatives",2,232,0.4,0.05,0.44,0.31,0.0,0.18,0.2,0.02,0.11
+81,Sub-Major,"Process, plant and machine operatives",6,147,0.37,0.52,0.44,0.31,0.54,0.14,0.22,0.48,0.11
+811,Minor,Process operatives,6,39,0.1,0.18,0.6,0.0,0.0,0.03,0.0,0.0,0.0
+8111,Unit,"Food, drink and tobacco process operatives",,6,0.0,0.0,0.57,0.0,0.0,0.0,0.0,0.0,0.0
+8112,Unit,Textile process operatives,,7,0.43,0.53,0.84,0.0,0.0,0.08,0.0,0.0,0.0
+8113,Unit,Chemical and related process operatives,,7,0.0,0.0,0.67,0.0,0.0,0.0,0.0,0.0,0.0
+8114,Unit,Plastics process operatives,,6,0.17,0.41,0.57,0.0,0.0,0.0,0.0,0.0,0.0
+8115,Unit,Metal making and treating process operatives,,7,0.0,0.0,0.29,0.0,0.0,0.0,0.0,0.0,0.0
+8119,Unit,Process operatives n.e.c.,,6,0.0,0.0,0.64,0.0,0.0,0.08,0.0,0.0,0.0
+812,Minor,Metal working machine operatives,1,6,0.0,,0.24,0.0,,0.0,0.0,,0.0
+8120,Unit,Metal working machine operatives ,,6,0.0,0.0,0.24,0.0,0.0,0.0,0.0,0.0,0.0
+813,Minor,Plant and machine operatives,6,37,0.21,0.26,0.53,0.08,0.14,0.11,0.06,0.13,0.03
+8131,Unit,Paper and wood machine operatives,,4,0.0,0.0,0.56,0.0,0.0,0.0,0.0,0.0,0.0
+8132,Unit,Mining and quarry workers and related operatives,,7,0.0,0.0,0.33,0.0,0.0,0.0,0.0,0.0,0.0
+8133,Unit,Energy plant operatives,,6,0.5,0.55,0.67,0.33,0.82,0.5,0.33,0.82,0.17
+8134,Unit,Water and sewerage plant operatives,,7,0.57,0.53,0.48,0.0,0.0,0.0,0.0,0.0,0.0
+8135,Unit,Printing machine assistants,,7,0.0,0.0,0.84,0.0,0.0,0.0,0.0,0.0,0.0
+8139,Unit,Plant and machine operatives n.e.c.,,6,0.17,0.41,0.28,0.17,0.41,0.17,0.0,0.0,0.0
+814,Minor,Assemblers and routine operatives,7,36,0.42,0.34,0.59,0.27,0.31,0.31,0.08,0.13,0.05
+8141,Unit,Assemblers (electrical and electronic products),,5,0.4,0.89,0.76,0.4,0.89,0.09,0.0,0.0,0.0
+8142,Unit,Assemblers (vehicles and metal goods),,4,0.5,0.58,0.48,0.0,0.0,0.22,0.0,0.0,0.0
+8143,Unit,Routine inspectors and testers,,5,1.0,0.71,0.49,0.8,0.84,0.69,0.2,0.45,0.2
+8144,Unit,"Weighers, graders and sorters",,6,0.67,0.82,1.0,0.5,1.22,0.61,0.33,0.82,0.17
+8145,Unit,"Tyre, exhaust and windscreen fitters",,5,0.2,0.45,0.23,0.0,0.0,0.2,0.0,0.0,0.0
+8146,Unit,Sewing machinists,,5,0.0,0.0,0.4,0.2,0.45,0.17,0.0,0.0,0.0
+8149,Unit,Assemblers and routine operatives n.e.c.,,6,0.17,0.41,0.76,0.0,0.0,0.22,0.0,0.0,0.0
+815,Minor,Construction operatives,4,24,0.09,0.11,0.2,0.1,0.2,0.08,0.0,0.0,0.0
+8151,Unit,"Scaffolders, stagers and riggers",,5,0.2,0.45,0.17,0.4,0.89,0.17,0.0,0.0,0.0
+8152,Unit,Road construction operatives,,7,0.0,0.0,0.13,0.0,0.0,0.0,0.0,0.0,0.0
+8153,Unit,Rail construction and maintenance operatives,,6,0.17,0.41,0.26,0.0,0.0,0.15,0.0,0.0,0.0
+8159,Unit,Construction operatives n.e.c.,,6,0.0,0.0,0.24,0.0,0.0,0.0,0.0,0.0,0.0
+816,Minor,"Production, factory and assembly supervisors ",1,5,1.4,,0.45,1.4,,0.29,1.2,,0.6
+8160,Unit,"Production, factory and assembly supervisors",,5,1.4,0.55,0.45,1.4,1.34,0.29,1.2,1.1,0.6
+82,Sub-Major,Transport and mobile machine drivers and operatives,3,85,0.44,0.25,0.45,0.31,0.21,0.21,0.19,0.16,0.1
+821,Minor,Road transport drivers,6,34,0.7,0.48,0.54,0.55,0.4,0.34,0.38,0.23,0.21
+8211,Unit,Heavy and large goods vehicle drivers,,7,0.71,1.11,0.49,0.43,1.13,0.63,0.57,0.98,0.29
+8212,Unit,Bus and coach drivers,,7,0.43,1.13,0.52,0.43,1.13,0.26,0.29,0.76,0.14
+8213,Unit,Taxi and cab drivers and chauffeurs,,5,0.0,0.0,0.2,0.0,0.0,0.0,0.0,0.0,0.0
+8214,Unit,Delivery drivers and couriers,,6,0.67,1.21,0.68,0.5,1.22,0.15,0.33,0.82,0.17
+8215,Unit,Driving instructors,,5,1.4,0.55,0.38,1.2,1.3,0.69,0.6,0.89,0.4
+8219,Unit,Road transport drivers n.e.c.,,4,1.0,1.41,0.94,0.75,1.5,0.28,0.5,1.0,0.25
+822,Minor,Mobile machine drivers and operatives,3,18,0.2,0.35,0.28,0.2,0.35,0.03,0.13,0.23,0.07
+8221,Unit,Crane drivers,,6,0.0,0.0,0.32,0.0,0.0,0.0,0.0,0.0,0.0
+8222,Unit,Fork-lift truck drivers,,5,0.6,1.34,0.2,0.6,1.34,0.09,0.4,0.89,0.2
+8229,Unit,Mobile machine drivers and operatives n.e.c.,,7,0.0,0.0,0.33,0.0,0.0,0.0,0.0,0.0,0.0
+823,Minor,Other drivers and transport operatives,5,33,0.41,0.28,0.54,0.17,0.29,0.25,0.07,0.15,0.03
+8231,Unit,Train and tram drivers,,9,0.44,0.53,0.43,0.0,0.0,0.25,0.0,0.0,0.0
+8232,Unit,Marine and waterways transport operatives,,5,0.0,0.0,0.56,0.0,0.0,0.27,0.0,0.0,0.0
+8233,Unit,Air transport operatives,,7,0.29,0.49,0.62,0.0,0.0,0.21,0.0,0.0,0.0
+8234,Unit,Rail transport operatives,,6,0.67,0.82,0.67,0.17,0.41,0.17,0.33,0.82,0.17
+8239,Unit,Other drivers and transport operatives n.e.c.,,6,0.67,0.82,0.44,0.67,1.03,0.35,0.0,0.0,0.0
+9,Major,Elementary occupations,2,189,0.28,0.31,0.48,0.19,0.27,0.15,0.14,0.19,0.06
+91,Sub-Major,Elementary trades and related occupations,3,57,0.06,0.05,0.39,0.0,0.0,0.03,0.0,0.0,0.0
+911,Minor,Elementary agricultural occupations,3,24,0.08,0.07,0.4,0.0,0.0,0.06,0.0,0.0,0.0
+9111,Unit,Farm workers,,7,0.0,0.0,0.58,0.0,0.0,0.06,0.0,0.0,0.0
+9112,Unit,Forestry and related workers,,10,0.1,0.32,0.32,0.0,0.0,0.13,0.0,0.0,0.0
+9119,Unit,Fishing and other elementary agriculture occupations n.e.c.,,7,0.14,0.38,0.31,0.0,0.0,0.0,0.0,0.0,0.0
+912,Minor,Elementary construction occupations,2,15,0.0,0.0,0.29,0.0,0.0,0.0,0.0,0.0,0.0
+9121,Unit,Groundworkers,,4,0.0,0.0,0.25,0.0,0.0,0.0,0.0,0.0,0.0
+9129,Unit,Elementary construction occupations n.e.c.,,11,0.0,0.0,0.33,0.0,0.0,0.0,0.0,0.0,0.0
+913,Minor,Elementary process plant occupations,3,18,0.1,0.17,0.48,0.0,0.0,0.04,0.0,0.0,0.0
+9131,Unit,Industrial cleaning process occupations,,3,0.0,0.0,0.3,0.0,0.0,0.0,0.0,0.0,0.0
+9132,Unit,"Packers, bottlers, canners and fillers",,7,0.29,0.49,0.68,0.0,0.0,0.0,0.0,0.0,0.0
+9139,Unit,Elementary process plant occupations n.e.c.,,8,0.0,0.0,0.47,0.0,0.0,0.11,0.0,0.0,0.0
+92,Sub-Major,Elementary administration and service occupations,6,132,0.5,0.53,0.58,0.38,0.35,0.26,0.27,0.25,0.13
+921,Minor,Elementary administration occupations,2,8,1.5,1.41,1.04,1.0,1.41,0.74,0.75,1.06,0.38
+9211,Unit,"Postal workers, mail sorters and messengers",,4,0.5,0.58,1.37,0.0,0.0,0.74,0.0,0.0,0.0
+9219,Unit,Elementary administration occupations n.e.c.,,4,2.5,1.0,0.72,2.0,1.41,0.73,1.5,1.0,0.75
+922,Minor,Elementary cleaning occupations,7,33,0.17,0.29,0.32,0.13,0.22,0.19,0.19,0.33,0.06
+9221,Unit,Window cleaners,,3,0.0,0.0,0.3,0.0,0.0,0.45,0.0,0.0,0.0
+9222,Unit,Street cleaners,,3,0.0,0.0,0.15,0.0,0.0,0.0,0.0,0.0,0.0
+9223,Unit,Cleaners and domestics,,5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+9224,Unit,"Launderers, dry cleaners and pressers",,7,0.14,0.38,0.43,0.0,0.0,0.19,0.0,0.0,0.0
+9225,Unit,Refuse and salvage occupations,,6,0.0,0.0,0.46,0.0,0.0,0.0,0.0,0.0,0.0
+9226,Unit,Vehicle valeters and cleaners,,4,0.25,0.5,0.44,0.5,1.0,0.18,0.75,1.5,0.25
+9229,Unit,Elementary cleaning occupations n.e.c.,,5,0.8,1.1,0.43,0.4,0.55,0.5,0.6,1.34,0.2
+923,Minor,Elementary security occupations,3,21,0.07,0.12,0.36,0.0,0.0,0.03,0.0,0.0,0.0
+9231,Unit,Security guards and related occupations,,10,0.2,0.42,0.57,0.0,0.0,0.09,0.0,0.0,0.0
+9232,Unit,School midday and crossing patrol occupations,,7,0.0,0.0,0.06,0.0,0.0,0.0,0.0,0.0,0.0
+9233,Unit,Exam invigilators,,4,0.0,0.0,0.45,0.0,0.0,0.0,0.0,0.0,0.0
+924,Minor,Elementary sales occupations,2,9,0.25,0.35,0.63,0.38,0.53,0.16,0.25,0.35,0.12
+9241,Unit,Shelf fillers,,4,0.5,1.0,0.72,0.75,1.5,0.32,0.5,1.0,0.25
+9249,Unit,Elementary sales occupations n.e.c.,,5,0.0,0.0,0.54,0.0,0.0,0.0,0.0,0.0,0.0
+925,Minor,Elementary storage occupations,4,20,0.6,0.8,0.54,0.45,0.9,0.24,0.25,0.5,0.15
+9251,Unit,Elementary storage supervisors,,5,1.8,0.84,0.67,1.8,1.64,0.42,1.0,1.0,0.6
+9252,Unit,Warehouse operatives,,5,0.2,0.45,0.47,0.0,0.0,0.18,0.0,0.0,0.0
+9253,Unit,Delivery operatives,,4,0.25,0.5,0.66,0.0,0.0,0.35,0.0,0.0,0.0
+9259,Unit,Elementary storage occupations n.e.c.,,6,0.17,0.41,0.37,0.0,0.0,0.0,0.0,0.0,0.0
+926,Minor,Other elementary services occupations,8,41,0.39,0.52,0.59,0.31,0.56,0.23,0.18,0.36,0.1
+9261,Unit,Bar and catering supervisors,,5,1.6,0.55,0.68,1.6,1.52,0.46,1.0,1.0,0.6
+9262,Unit,Hospital porters,,5,0.0,0.0,0.18,0.0,0.0,0.0,0.0,0.0,0.0
+9263,Unit,Kitchen and catering assistants,,5,0.0,0.0,0.38,0.0,0.0,0.0,0.0,0.0,0.0
+9264,Unit,Waiters and waitresses,,5,0.6,0.89,0.51,0.6,1.34,0.83,0.4,0.89,0.2
+9265,Unit,Bar staff,,4,0.25,0.5,0.66,0.0,0.0,0.0,0.0,0.0,0.0
+9266,Unit,Coffee shop workers,,4,0.25,0.5,0.77,0.0,0.0,0.0,0.0,0.0,0.0
+9267,Unit,Leisure and theme park attendants,,5,0.2,0.45,0.72,0.0,0.0,0.09,0.0,0.0,0.0
+9269,Unit,Other elementary services occupations n.e.c.,,8,0.25,0.46,0.82,0.25,0.71,0.47,0.0,0.0,0.0
