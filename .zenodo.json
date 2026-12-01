@@ -1,0 +1,28 @@
+{
+  "upload_type": "dataset",
+  "title": "AI exposure and Minimum Viable Output (MVO) scores for UK occupations (SOC 2020)",
+  "version": "2.0.0",
+  "creators": [
+    {"name": "Ransom, James", "affiliation": "University of Salford", "orcid": "0000-0002-3377-5414"},
+    {"name": "Whittle, Richard", "affiliation": "University of Salford", "orcid": "0000-0002-1866-0053"}
+  ],
+  "description": "<p>Task-level and occupation-level scores for generative-AI exposure (time saved) and Minimum Viable Output (whether generative AI can produce an output the recipient would accept) for the 2,647 tasks and 412 unit groups of the UK Standard Occupational Classification 2020, rated 0-3 by a panel of five large language models, with an Eloundou et al. (2023) benchmark score rated by the same panel. Includes every model rating and written justification for two scoring rounds (March 2026 and November 2026), the prompts, code, and employment counts by region from the ONS Annual Population Survey.</p><p>Data are licensed CC BY 4.0; code (the <code>code/</code> folder) is licensed MIT. See the README for details and the source attributions.</p>",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "generative AI",
+    "AI exposure",
+    "occupations",
+    "SOC 2020",
+    "labour market",
+    "large language models",
+    "United Kingdom"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.2139/ssrn.6460768",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-workingpaper",
+      "scheme": "doi"
+    }
+  ]
+}
