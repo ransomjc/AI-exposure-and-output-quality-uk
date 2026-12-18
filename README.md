@@ -132,7 +132,7 @@ Please cite the dataset using its Zenodo DOI:
 
 > Ransom, J. and Whittle, R. (2026). *AI exposure and Minimum Viable Output (MVO) scores for UK occupations (SOC 2020)* (Version 2.1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24726251
 
-This DOI always resolves to the latest version. To cite version 2.1.0 specifically, use [10.5281/zenodo.XXXXXXXX](https://doi.org/10.5281/zenodo.XXXXXXXX) <!-- TODO: version DOI from Zenodo after release -->. Version 2.0.0 is [10.5281/zenodo.24726252](https://doi.org/10.5281/zenodo.24726252). GitHub's "Cite this repository" button uses `CITATION.cff`.
+This DOI always resolves to the latest version. To cite version 2.0.0 specifically, use [10.5281/zenodo.24726252](https://doi.org/10.5281/zenodo.24726252). GitHub's "Cite this repository" button uses `CITATION.cff`.
 
 ## Contact
 
