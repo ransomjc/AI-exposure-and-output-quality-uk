@@ -25,3 +25,6 @@ v2,eloundou,deepseek/deepseek-v4-pro,deepseek,deepseek-v4-pro,2026-12-01,real-ti
 v2,eloundou,anthropic/claude-sonnet-5.5,anthropic,claude-sonnet-5.5,2026-12-01,batch,low,,provider default,prompts/eloundou_rubric_README.md,
 v2,eloundou,openai/gpt-6.1-terra,openai,gpt-6.1-terra,2026-12-01,real-time,none,1024,provider default,prompts/eloundou_rubric_README.md,
 v2,eloundou,mistralai/mistral-medium-3-5,mistralai,mistral-medium-3-5,2026-12-01,batch,none,,provider default,prompts/eloundou_rubric_README.md,
+v0,exposure,google/gemini-2.5-flash,google,gemini-2.5-flash,2025-10-02,real-time,not sent (model default),,provider default,prompts/exposure_prompt.md,pilot round; 1 task returned no score (stored as missing)
+v0,exposure,deepseek/deepseek-v3.1-terminus,deepseek,deepseek-v3.1-terminus,2025-10-02,real-time,not sent (model default),,provider default,prompts/exposure_prompt.md,pilot round
+v0,exposure,openai/gpt-5-mini,openai,gpt-5-mini,2025-10-02,real-time,not sent (model default),,provider default,prompts/exposure_prompt.md,pilot round; 2 tasks returned no score (stored as missing)

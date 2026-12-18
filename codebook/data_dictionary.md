@@ -39,10 +39,11 @@ The Eloundou categories are closer to nominal than ordinal: 3 is not "more expos
 
 | Round | Scored | Exposure and MVO panel | Eloundou model(s) |
 |---|---|---|---|
+| `v0` | 2 October 2025 (pilot; exposure only) | Gemini 2.5 Flash, DeepSeek V3.1 Terminus, GPT-5 mini (exposure only; MVO not scored) | Not scored |
 | `v1` | February–March 2026 | Qwen 3.5 Flash, Gemini 3.1 Flash Lite, GPT-5.4, DeepSeek V3.2, Claude Haiku 4.5 | Gemini 3.1 Flash Lite |
 | `v2` | 19–20 November 2026 (Eloundou: Gemini 20 November, other models 1 December) | Gemini 4 Carbon, DeepSeek V4 Pro, Claude Sonnet 5.5, GPT-6.1 Terra, Mistral Medium 3.5 | The same five models |
 
-The prompts were the same in both rounds. The summary files (`tasks_scores.csv`, `occupations_soc2020.csv`, `employment_regions_jun2026.csv`) are for round v2.
+The exposure prompt and the task list were the same in all three rounds, and the MVO prompt was the same in v1 and v2. Round v0 was a pilot: three models, exposure only, no reasoning parameter sent. The summary files (`tasks_scores.csv`, `occupations_soc2020.csv`, `employment_regions_jun2026.csv`) are for round v2.
 
 ---
 
@@ -88,18 +89,18 @@ One row per task (2,647 rows). Round v2.
 
 ## `data/ratings_raw_long.csv`
 
-Every rating from every model in both rounds: one row per task × round × dimension × model (68,822 rows: 2,647 tasks × 11 model–dimension pairs in v1, and × 15 in v2).
+Every rating from every model in all three rounds: one row per task × round × dimension × model (76,763 rows: 2,647 tasks × 3 model–dimension pairs in v0, × 11 in v1 and × 15 in v2).
 
 | Column | Type | Description |
 |---|---|---|
 | `task_id` | text | Task identifier (joins to `tasks_source.csv`) |
 | `soc2020_unit` | text | SOC 2020 Unit group code |
-| `round` | text | `v1` or `v2` |
+| `round` | text | `v0`, `v1` or `v2` |
 | `dimension` | text | `exposure`, `mvo` or `eloundou` |
 | `model_id` | text | OpenRouter model ID (joins to `models.csv` with `round` and `dimension`) |
 | `score` | integer, 0–3 | The model's score. Empty if the reply could not be parsed as a whole number from 0 to 3. |
 
-Seven ratings are missing, all in v1: six replies that could not be parsed, and one out-of-range score (Qwen 3.5 Flash, exposure, task 6240-T5, which returned 4). v2 is complete.
+Ten ratings are missing. Seven are in v1: six replies that could not be parsed, and one out-of-range score (Qwen 3.5 Flash, exposure, task 6240-T5, which returned 4). Three are in v0: replies that returned no score (one from Gemini 2.5 Flash, two from GPT-5 mini). v2 is complete.
 
 ## `data/justifications.jsonl`
 
@@ -116,7 +117,7 @@ Read with, for example, `pandas.read_json("data/justifications.jsonl", lines=Tru
 
 ## `data/models.csv`
 
-One row per round × dimension × model (26 rows).
+One row per round × dimension × model (29 rows).
 
 | Column | Description |
 |---|---|
@@ -163,18 +164,18 @@ Sums of Unit-group employment fall slightly short of the published totals becaus
 
 ## `data/validation/`
 
-Written by `code/03_validation.py` from `ratings_raw_long.csv`.
+Written by `code/03_validation.py` from `ratings_raw_long.csv`, except `leave_one_out.csv` (see below).
 
-- **`agreement_summary.csv`:** for each round and dimension rated by more than one model (v1 Eloundou had one model, so it is not included):
+- **`agreement_summary.csv`:** for each round and dimension rated by more than one model (v1 Eloundou had one model, so it is not included; v0 has exposure only):
   - Krippendorff's alpha, nominal (`alpha_nominal`), ordinal (`alpha_ordinal`) and interval (`alpha_interval`). Nominal is the appropriate one for Eloundou.
   - For Eloundou only, `alpha_exposed`: nominal alpha on whether each model rates the task as exposed (score 1–3) or not.
   - The mean across model pairs of Cohen's kappa, unweighted (`mean_kappa`) and quadratic-weighted (`mean_weighted_kappa`), and of the Spearman correlation (`mean_spearman`).
-  - The share of tasks where all five models give the same score (`all_models_agree`).
+  - The share of tasks where all the round's models give the same score (`all_models_agree`).
   - The mean task-level standard deviation across models (`mean_task_sd`).
 - **`agreement_pairwise.csv`:** for every pair of models in a round:
   - Cohen's kappa, unweighted (`kappa`) and quadratic-weighted (`weighted_kappa`), the Spearman correlation and the share of tasks with the same score (`exact_agreement`).
   - `n_tasks`: tasks both models scored.
-- **`measure_correlations.csv`:** for each round, Pearson and Spearman correlations between each pair of measures (exposure, MVO, Eloundou):
+- **`measure_correlations.csv`:** for each round that scored more than one measure (so not v0), Pearson and Spearman correlations between each pair of measures (exposure, MVO, Eloundou):
   - **At task level:** task medians.
   - **At Unit-group level:** the mean of those task scores.
 - **`round_stability.csv`:** v1 against v2 for each dimension:
@@ -182,6 +183,11 @@ Written by `code/03_validation.py` from `ratings_raw_long.csv`.
   - **At Unit-group level:** compares the mean of task scores.
   - **At both levels:** Pearson and Spearman correlations, the mean in each round, and `mean_difference` (v2 − v1).
   - **`eloundou_gemini`:** v1 Eloundou was scored by one model (Gemini 3.1 Flash Lite). This row compares it with v2's Gemini model alone, for a like-for-like comparison.
+- **`leave_one_out.csv`:** sensitivity of the v2 Unit-group scores to the make-up of the panel. Computed from the v2 rows of `ratings_raw_long.csv` in the authors' analysis code (it is not written by `code/03_validation.py`). It reproduces Table 4 of the working paper. One row per round × variant × dimension (exposure and MVO):
+  - `round`: `v2`.
+  - `variant`: the full panel (task median), the mean of the five models instead of the median, or the median without one model (named by its OpenRouter ID).
+  - `spearman`: Spearman correlation of the variant's Unit-group scores with the full panel's.
+  - `uk_weighted`: the UK mean of the variant's Unit-group scores, weighted by employment.
 
 ## `data/v1_march2026/`
 

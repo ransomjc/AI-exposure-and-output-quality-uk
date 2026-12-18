@@ -11,7 +11,7 @@ This dataset scores every task in the UK Standard Occupational Classification 20
 
 Each of the 2,647 tasks in the 412 SOC 2020 unit groups is rated 0–3 by a panel of five large language models (LLMs). The ratings are then aggregated to occupations at every SOC level. The same panel also rates each task on the rubric of Eloundou et al. (2023), as a benchmark for comparison.
 
-The release includes every individual model rating and written justification from two scoring rounds (March 2026 and November 2026). It also includes the prompts, the code, and employment counts by occupation and region from the ONS Annual Population Survey.
+The release includes every individual model rating and written justification from two scoring rounds (March 2026 and November 2026), and from an exposure-only pilot round (October 2025). It also includes the prompts, the code, and employment counts by occupation and region from the ONS Annual Population Survey.
 
 The method and results are described in the working paper: Ransom, J. and Whittle, R., *A Framework for Assessing AI Exposure and Output Quality Across UK Occupations and Regions*, SSRN, [doi:10.2139/ssrn.6460768](https://dx.doi.org/10.2139/ssrn.6460768).
 
@@ -25,6 +25,7 @@ The method and results are described in the working paper: Ransom, J. and Whittl
 | The models' written reasons | `data/justifications.jsonl` |
 | Employment by occupation and region, with scores | `data/employment_regions_jun2026.csv` |
 | The scores as released in March 2026 | `data/v1_march2026/` |
+| How much the scores depend on the choice of models | `data/validation/leave_one_out.csv` |
 
 Every variable is defined in [`codebook/data_dictionary.md`](codebook/data_dictionary.md).
 
@@ -39,13 +40,14 @@ LICENSE-CODE                      MIT (code/)
 data/
   occupations_soc2020.csv         551 SOC groups (9 Major, 26 Sub-Major, 104 Minor, 412 Unit), v2 scores
   tasks_scores.csv                2,647 tasks, v2 scores (median, mean, SD across models)
-  ratings_raw_long.csv            68,822 ratings: task x round x dimension x model
+  ratings_raw_long.csv            76,763 ratings: task x round x dimension x model
   justifications.jsonl            the models' written answers, same rows as above
   models.csv                      model IDs, dates and request settings
   tasks_source.csv                SOC 2020 task text and codes (the scoring input)
   employment_regions_jun2026.csv  APS employment by SOC group and region, with scores
   employment_source/              the Nomis download used for the employment table
-  validation/                     inter-model agreement, cross-measure correlations, v1-v2 stability
+  validation/                     inter-model agreement, cross-measure correlations, v1-v2 stability,
+                                  leave-one-model-out sensitivity (v2)
   v1_march2026/                   the March 2026 release, unchanged
 codebook/
   data_dictionary.md              variable definitions, scales, aggregation
@@ -73,10 +75,11 @@ code/
 
 | Round | Date | Panel |
 |---|---|---|
+| v0 (pilot) | 2 October 2025 | Exposure only: Gemini 2.5 Flash, DeepSeek V3.1 Terminus, GPT-5 mini |
 | v1 | February–March 2026 | Qwen 3.5 Flash, Gemini 3.1 Flash Lite, GPT-5.4, DeepSeek V3.2, Claude Haiku 4.5 |
 | v2 | November–December 2026 | Gemini 4 Carbon, DeepSeek V4 Pro, Claude Sonnet 5.5, GPT-6.1 Terra, Mistral Medium 3.5 |
 
-The prompts were identical in both rounds. The headline files use v2. v1 is kept so that results in the March 2026 working paper can be reproduced, and so that stability across model generations can be measured.
+The prompts were identical in v1 and v2, and the pilot used the same exposure prompt and task list. The headline files use v2. v1 is kept so that results in the March 2026 working paper can be reproduced, and so that stability across model generations can be measured. The v0 pilot scored exposure only, with three models; its ratings and justifications are in the same long files, and its inter-model agreement is in `agreement_summary.csv` and `agreement_pairwise.csv`.
 
 ### Agreement and stability (from `data/validation/`)
 
@@ -99,7 +102,7 @@ python -m venv .venv && source .venv/bin/activate
 pip install -r code/requirements.txt
 
 python code/02_aggregate.py       # data/ratings_raw_long.csv -> tasks_scores.csv, occupations_soc2020.csv
-python code/03_validation.py      # -> data/validation/
+python code/03_validation.py      # -> data/validation/ (all files except leave_one_out.csv, which comes from the analysis code)
 python code/04_lfs_merge.py       # -> employment_regions_jun2026.csv
 ```
 
@@ -127,9 +130,9 @@ Models and settings are set in `code/config.yaml`. The output in `output/` has t
 
 Please cite the dataset using its Zenodo DOI:
 
-> Ransom, J. and Whittle, R. (2026). *AI exposure and Minimum Viable Output (MVO) scores for UK occupations (SOC 2020)* (Version 2.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24726251
+> Ransom, J. and Whittle, R. (2026). *AI exposure and Minimum Viable Output (MVO) scores for UK occupations (SOC 2020)* (Version 2.1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24726251
 
-This DOI always resolves to the latest version. To cite version 2.0.0 specifically, use [10.5281/zenodo.24726252](https://doi.org/10.5281/zenodo.24726252). GitHub's "Cite this repository" button uses `CITATION.cff`.
+This DOI always resolves to the latest version. To cite version 2.1.0 specifically, use [10.5281/zenodo.XXXXXXXX](https://doi.org/10.5281/zenodo.XXXXXXXX) <!-- TODO: version DOI from Zenodo after release -->. Version 2.0.0 is [10.5281/zenodo.24726252](https://doi.org/10.5281/zenodo.24726252). GitHub's "Cite this repository" button uses `CITATION.cff`.
 
 ## Contact
 

@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.1.0 (December 2026)
+
+Adds the pilot scoring round (v0) and a panel-sensitivity table. Existing scores are unchanged.
+
+- `data/ratings_raw_long.csv` and `data/justifications.jsonl`: 7,941 exposure ratings and justifications from the October 2025 pilot (round `v0`). Three models (Gemini 2.5 Flash, DeepSeek V3.1 Terminus, GPT-5 mini) scored all 2,647 tasks on 2 October 2025 with the same exposure prompt and task list as v1 and v2. No reasoning parameter was sent. MVO and Eloundou et al. were not scored in this round. Three ratings returned no score and are stored as missing.
+- `data/models.csv`: three rows for round v0.
+- `data/validation/leave_one_out.csv` (new): v2 Unit-group scores recomputed with each model left out in turn, and with the mean instead of the median. It gives the Spearman correlation with the full panel and the UK employment-weighted mean (Table 4 of the working paper).
+- `data/validation/agreement_summary.csv` and `agreement_pairwise.csv`: rows added for v0 exposure; the v1 and v2 rows are unchanged.
+- `code/03_validation.py`: skips rounds that scored only one measure when correlating measures, so that it runs with v0 in the ratings file.
+- `code/requirements.txt`: adds `scipy`, which pandas needs for the Spearman correlations in `03_validation.py` (missing from 2.0.0).
+
 ## 2.0.0 (December 2026)
 
 Second scoring round (v2) and restructured for deposit on Zenodo.

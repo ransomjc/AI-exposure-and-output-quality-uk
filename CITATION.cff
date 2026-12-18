@@ -2,9 +2,9 @@ cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below."
 type: dataset
 title: "AI exposure and Minimum Viable Output (MVO) scores for UK occupations (SOC 2020)"
-version: 2.0.0
+version: 2.1.0
 doi: 10.5281/zenodo.24726251
-date-released: 2026-12-01
+date-released: 2026-12-18
 authors:
   - family-names: Ransom
     given-names: James
@@ -24,7 +24,8 @@ abstract: >-
   accept) for the 2,647 tasks and 412 unit groups of the UK Standard Occupational
   Classification 2020, rated 0-3 by a panel of five large language models, with an
   Eloundou et al. (2023) benchmark score rated by the same panel. Includes every model rating and written
-  justification for two scoring rounds (March 2026 and November 2026), the prompts, code,
+  justification for two scoring rounds (March 2026 and November 2026) and an exposure-only
+  pilot round (October 2025), the prompts, code,
   and employment counts by region from the ONS Annual Population Survey.
 keywords:
   - generative AI

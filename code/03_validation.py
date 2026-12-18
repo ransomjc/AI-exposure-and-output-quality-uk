@@ -1,4 +1,4 @@
-"""Inter-model agreement within each round, and stability between rounds (v1 -> v2).
+"""Inter-model agreement within each round (v0, v1, v2), and stability between rounds (v1 -> v2).
 
     python code/03_validation.py
 
@@ -12,13 +12,17 @@ agreement_summary.csv   per round x dimension rated by more than one model: Krip
 agreement_pairwise.csv  the same pairwise statistics for every pair of models
 measure_correlations.csv  per round, correlations between the three measures (exposure, MVO,
                         Eloundou) at task level (task medians) and Unit-group level (mean of
-                        task medians): Pearson and Spearman
+                        task medians): Pearson and Spearman. Rounds that scored only one
+                        measure (v0: exposure only) are skipped
 round_stability.csv     v1 vs v2 per dimension, at task level (task medians) and Unit-group
                         level (mean of task medians): Pearson and Spearman correlation, mean
                         difference (v2 - v1), and, at task level, exact agreement and
                         agreement within one point. v1 Eloundou was scored by one model
                         (Gemini 3.1 Flash Lite), so Eloundou is also compared with v2's
                         Gemini model alone ('eloundou_gemini')
+
+leave_one_out.csv in the same folder is not written by this script: it was computed from the
+v2 ratings in the analysis repository (each v2 model left out in turn, and mean vs median).
 """
 from itertools import combinations
 
@@ -128,10 +132,11 @@ def measure_correlations(ratings, tasks):
     units = tasks.set_index('task_id')['soc2020_unit']
     rows = []
     for rnd in sorted(ratings['round'].unique()):
-        task = pd.DataFrame({dim: task_values(ratings, rnd, dim) for dim in DIMENSIONS})
+        dims = [d for d in DIMENSIONS if ((ratings['round'] == rnd) & (ratings['dimension'] == d)).any()]
+        task = pd.DataFrame({dim: task_values(ratings, rnd, dim) for dim in dims})
         unit = task.groupby(units).mean()
         for level, df in [('task', task), ('unit', unit)]:
-            for a, b in combinations(DIMENSIONS, 2):
+            for a, b in combinations(dims, 2):  # skips rounds with one measure (v0: exposure only)
                 both = df[[a, b]].dropna()
                 rows.append({'round': rnd, 'level': level, 'measure_a': a, 'measure_b': b,
                              'n': len(both), 'pearson': both[a].corr(both[b]),

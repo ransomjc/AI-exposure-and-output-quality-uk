@@ -1,0 +1,15 @@
+round,variant,dimension,spearman,uk_weighted
+v2,Full panel (median),exposure,1.0,1.171
+v2,Mean instead of median,exposure,0.979,1.267
+v2,Without anthropic/claude-sonnet-5.5,exposure,0.984,1.304
+v2,Without deepseek/deepseek-v4-pro,exposure,0.991,1.161
+v2,Without google/gemini-4-carbon,exposure,0.98,1.25
+v2,Without mistralai/mistral-medium-3-5,exposure,0.993,1.107
+v2,Without openai/gpt-6.1-terra,exposure,0.979,1.248
+v2,Full panel (median),mvo,1.0,1.132
+v2,Mean instead of median,mvo,0.987,1.14
+v2,Without anthropic/claude-sonnet-5.5,mvo,0.989,1.113
+v2,Without deepseek/deepseek-v4-pro,mvo,0.991,1.1
+v2,Without google/gemini-4-carbon,mvo,0.991,1.17
+v2,Without mistralai/mistral-medium-3-5,mvo,0.993,1.101
+v2,Without openai/gpt-6.1-terra,mvo,0.989,1.125
